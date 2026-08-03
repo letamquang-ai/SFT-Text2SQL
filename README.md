@@ -33,7 +33,7 @@ sft_text2sql/
 - A Hugging Face account/token if `Qwen/Qwen2.5-7B-Instruct` requires auth
   (`huggingface-cli login`)
 
-## Steps
+## Set up
 
 ```bash
 # Download + extract Spider data
@@ -58,10 +58,50 @@ conda install -y -c nvidia/label/cuda-12.8.0 cuda-toolkit
 pip install -r requirements.txt
 ```
 
+## Training model
+
+Use these files:
+
+```bash
+qwen2_table.ipynb
+pre_train.ipynb
+pre_test.ipynb
+```
+
+Run python files:
+
+```bash
+cd utils
+python train_SQL.py
+python test_SQL.py
+python generate_train_dataset.py
+python generate_test_dataset.py
+cd ..
+```
+
+Continue on:
+
+```bash
+qwen2_SQL.ipynb
+inference_SQL.ipynb
+```
+
+## Evaluate
+
+```bash
+cd evaluate
+python evaluation_spider.py
+cd ..
+```
+
+## Demo
+
+```bash
+python demo.py
+```
+
 ## Notes
 
-- If `spider_data.zip` has a different internal structure than
-  `spider_data/spider_data/...`, adjust the `mv` step in `setup.sh` accordingly.
 - If the Hugging Face model is gated, run `huggingface-cli login` first and
   accept the model's license on its Hugging Face page.
 - `nvidia/label/cuda-12.8.0` installs the CUDA toolkit *inside* the conda env;
