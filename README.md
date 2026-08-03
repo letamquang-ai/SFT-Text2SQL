@@ -11,7 +11,17 @@ sft_text2sql/
 ├── data/                       # Spider dataset (flattened from spider_data.zip)
 ├── models/
 │   └── Qwen2.5-7B-Instruct/    # base model weights
+├── dataset/                    # dataset loading / processing code
+├── evaluate/                   # evaluation scripts
+├── utils/                      # shared utility functions
+├── demo.py                     # quick demo / inference entry point
+├── inference_SQL.ipynb         # inference notebook
+├── pre_test.ipynb              # pre-training test / sanity checks
+├── pre_train.ipynb             # pre-training notebook
+├── qwen2_SQL.ipynb             # Qwen2.5 SFT for text-to-SQL
+├── qwen2_table.ipynb           # Qwen2.5 SFT for table understanding
 ├── requirements.txt
+├── setup.sh
 └── README.md
 ```
 
