@@ -1,0 +1,192 @@
+db_id,question,query,correct_tables
+academic,return me the number of papers on PVLDB after 2000 .,"SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  ""PVLDB"" AND t2.year  >  2000;","publication, journal"
+academic,"return me the year of "" Making database systems usable ""","SELECT YEAR FROM publication WHERE title  =  ""Making database systems usable"";",publication
+academic,return me all the keywords in Databases area .,"SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did  =  t2.did JOIN keyword AS t1 ON t1.kid  =  t2.kid WHERE t3.name  =  ""Databases"";","keyword, domain, domain_keyword"
+academic,return me the paper with the most citations .,SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1;,publication
+academic,return me the citations of each paper in PVLDB .,"SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  ""PVLDB"";","publication, journal"
+academic,return me the papers after 2000 .,SELECT title FROM publication WHERE YEAR  >  2000;,publication
+academic,"return me the number of papers in PVLDB containing keyword "" Keyword search "" .","SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid  =  t1.kid JOIN publication AS t4 ON t4.pid  =  t2.pid JOIN journal AS t3 ON t4.jid  =  t3.jid WHERE t3.name  =  ""PVLDB"" AND t1.keyword  =  ""Keyword search"";","keyword, publication_keyword, publication, journal"
+apartment_rentals,Find the booking start date and end date for the apartments that have more than two bedrooms.,"SELECT T1.booking_start_date ,  T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T2.bedroom_count  >  2","apartments, apartment_bookings"
+apartment_rentals,"Show the average room count of the apartments that have booking status code ""Provisional"".","SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  ""Provisional""","apartments, apartment_bookings"
+apartment_rentals,Give me the minimum and maximum bathroom count among all the apartments.,"SELECT min(bathroom_count) ,  max(bathroom_count) FROM Apartments",apartments
+apartment_rentals,Return each apartment type code along with the maximum and minimum number of rooms among each type.,"SELECT apt_type_code ,  max(room_count) ,  min(room_count) FROM Apartments GROUP BY apt_type_code",apartments
+apartment_rentals,"Which apartments have bookings with status code ""Confirmed""? Return their apartment numbers.","SELECT DISTINCT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  ""Confirmed""","apartments, apartment_bookings"
+bike_1,What is the total and maximum duration for all trips with the bike id 636?,"SELECT sum(duration) ,  max(duration) FROM trip WHERE bike_id  =  636",trip
+bike_1,What are the 3 most common cloud covers in the zip code of 94107?,SELECT cloud_cover FROM weather WHERE zip_code  =  94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3,weather
+bike_1,Give me ids for all the trip that took place in a zip code area with average mean temperature above 60.,SELECT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code  =  T2.zip_code GROUP BY T2.zip_code HAVING avg(T2.mean_temperature_f)  >  60,"weather, trip"
+bike_1,What is the id of the shortest trip?,SELECT id FROM trip ORDER BY duration LIMIT 1,trip
+bike_1,What are all the different start station names for a trip that lasted less than 100?,SELECT DISTINCT start_station_name FROM trip WHERE duration  <  100,trip
+bike_1,What zip codes have a station with a max temperature greater than or equal to 80 and when did it reach that temperature?,"SELECT date ,  zip_code FROM weather WHERE max_temperature_f  >=  80",weather
+browser_web,What are the name and os of web client accelerators that do not work with only a 'Broadband' type connection?,"SELECT name ,  operating_system FROM web_client_accelerator WHERE CONNECTION != 'Broadband'",web_client_accelerator
+browser_web,How many accelerators are not compatible with the browsers listed ?,SELECT count(*) FROM web_client_accelerator WHERE id NOT IN ( SELECT accelerator_id FROM accelerator_compatible_browser );,"accelerator_compatible_browser, web_client_accelerator"
+cinema,Show the cinema name and location for cinemas with capacity above average.,"SELECT name ,  LOCATION FROM cinema WHERE capacity  >  (SELECT avg(capacity) FROM cinema)",cinema
+cinema,Show each location and the number of cinemas there.,"SELECT LOCATION ,  count(*) FROM cinema GROUP BY LOCATION",cinema
+college_2,What is the name and building of the departments whose budget is more than the average budget?,"SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",department
+college_2,What is the department name and corresponding building for the department with the greatest budget?,"SELECT dept_name ,  building FROM department ORDER BY budget DESC LIMIT 1",department
+college_2,How many classrooms are not in Lamberton?,SELECT count(*) FROM classroom WHERE building != 'Lamberton',classroom
+college_2,What are the names of the instructors in the Comp. Sci. department who earn more than 80000?,SELECT name FROM instructor WHERE dept_name  =  'Comp. Sci.'  AND salary  >  80000,instructor
+college_2,What is the name of the department with an instructure who has a name like 'Soisalon'?,SELECT dept_name FROM instructor WHERE name LIKE '%Soisalon%',instructor
+college_2,Find the number and averaged salary of all instructors who are in the department with the highest budget.,"SELECT avg(T1.salary) ,  count(*) FROM instructor AS T1 JOIN department AS T2 ON T1.dept_name  =  T2.dept_name ORDER BY T2.budget DESC LIMIT 1","instructor, department"
+college_2,Find the name and salary of instructors who are advisors of the students from the Math department.,"SELECT T2.name ,  T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id  =  T2.id JOIN student AS T3 ON T1.s_id  =  T3.id WHERE T3.dept_name  =  'Math'","instructor, advisor, student"
+college_2,Give the name and building of the departments with greater than average budget.,"SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",department
+college_2,What are the greatest and average capacity for rooms in each building?,"SELECT max(capacity) ,  avg(capacity) ,  building FROM classroom GROUP BY building",classroom
+concert_singer,"What is the average, minimum, and maximum age for all French singers?","SELECT avg(age) ,  min(age) ,  max(age) FROM singer WHERE country  =  'France'",singer
+concert_singer,How many singers are from each country?,"SELECT country ,  count(*) FROM singer GROUP BY country",singer
+csu_1,What campuses opened before 1800?,SELECT campus FROM campuses WHERE YEAR  <  1800,campuses
+csu_1,How many universities have a campus fee greater than the average?,SELECT count(*) FROM csu_fees WHERE campusfee  >  (SELECT avg(campusfee) FROM csu_fees),csu_fees
+csu_1,Which campus has the most degrees conferred in all times?,SELECT campus FROM degrees GROUP BY campus ORDER BY sum(degrees) DESC LIMIT 1,degrees
+csu_1,"What is the campus fee of ""San Francisco State University"" in year 2000?","SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus  =  t2.id WHERE t2.campus  =  ""San Francisco State University"" AND t1.year  =  2000","campuses, csu_fees"
+csu_1,List the campus that have between 600 and 1000 faculty lines in year 2004.,SELECT T1.campus FROM campuses AS t1 JOIN faculty AS t2 ON t1.id  =  t2.campus WHERE t2.faculty  >=  600 AND t2.faculty  <=  1000 AND T1.year  =  2004,"campuses, faculty"
+csu_1,What are the campuses that opened in 1958?,SELECT campus FROM campuses WHERE YEAR  =  1958,campuses
+csu_1,What campuses are in Los Angeles county?,"SELECT campus FROM campuses WHERE county  =  ""Los Angeles""",campuses
+customers_card_transactions,What are the valid from and valid to dates for the card with the number 4560596484842?,"SELECT date_valid_from ,  date_valid_to FROM Customers_cards WHERE card_number  =  ""4560596484842""",customers_cards
+customers_card_transactions,"Return the id of the customer who has the most cards, as well as the number of cards.","SELECT customer_id ,  count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1",customers_cards
+customers_card_transactions,How many different card types are there?,SELECT count(DISTINCT card_type_code) FROM Customers_Cards,customers_cards
+department_store,Return the staff ids and genders for any staff with the title Department Manager.,"SELECT T1.staff_id ,  T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  ""Department Manager""","staff, staff_department_assignments"
+department_store,Give the id and product type of the product with the lowest price.,"SELECT product_id ,  product_type_code FROM products ORDER BY product_price LIMIT 1",products
+department_store,"What are the names and genders of staff who have held the title Sales Person, but never Clerical Staff?","SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  ""Sales Person"" EXCEPT SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  ""Clerical Staff""","staff, staff_department_assignments"
+department_store,Return the name and job title of the staff with the latest date assigned.,"SELECT T1.staff_name ,  T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1","staff, staff_department_assignments"
+department_store,"What are the highest and lowest prices of products, grouped by and alphabetically ordered by product type?","SELECT max(product_price) ,  min(product_price) ,  product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code",products
+department_store,What are the average amount purchased and value purchased for the supplier who supplies the most products.,"SELECT avg(total_amount_purchased) ,  avg(total_value_purchased) FROM Product_Suppliers WHERE supplier_id  =  (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)",product_suppliers
+department_store,Count the number of distinct product types.,SELECT count(DISTINCT product_type_code) FROM products,products
+department_store,What are the names of staff who have been assigned multiple jobs?,SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*)  >  1,"staff, staff_department_assignments"
+dog_kennels,What are the date and the operating professional's first name of each treatment?,"SELECT T1.date_of_treatment ,  T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id  =  T2.professional_id","professionals, treatments"
+dog_kennels,What are the arriving date and the departing date of the dogs who have gone through a treatment?,"SELECT DISTINCT T1.date_arrived ,  T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id","dogs, treatments"
+dog_kennels,"List the email, cell phone and home phone of all the professionals.","SELECT email_address ,  cell_number ,  home_phone FROM professionals",professionals
+dog_kennels,What are the names of the dogs for which the owner has not spend more than 1000 for treatment ?,select name from dogs where dog_id not in ( select dog_id from treatments group by dog_id having sum(cost_of_treatment)  >  1000 ),"dogs, treatments"
+dog_kennels,Find the number of professionals who have not treated any dogs.,SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments ),"professionals, treatments"
+dog_kennels,Which dogs are of the rarest breed? Show their names and treatment dates.,"SELECT T1.name ,  T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id WHERE T1.breed_code  =  ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )","dogs, treatments"
+election,Show the people that have been comptroller the most times and the corresponding number of times.,"SELECT Comptroller ,  COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1",party
+election,Who are the lieutenant governor and comptroller from the democratic party?,"SELECT Lieutenant_Governor ,  Comptroller FROM party WHERE Party  =  ""Democratic""",party
+election,Show the delegates and the names of county they belong to.,"SELECT T2.Delegate ,  T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id  =  T2.District","county, election"
+election,What are the names of parties that do not have delegates in election?,SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election),"party, election"
+election,Show the name of the party that has at least two records.,SELECT Party FROM party GROUP BY Party HAVING COUNT(*)  >=  2,party
+election,On average how large is the population of the counties?,SELECT avg(Population) FROM county,county
+election,"For each party, return the name of the party and the number of delegates from that party.","SELECT T2.Party ,  COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party  =  T2.Party_ID GROUP BY T1.Party","election, party"
+flight_company,What are the names and types of the companies that have ever operated a flight?,"SELECT T1.name ,  T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id  =  T2.company_id","operate_company, flight"
+flight_company,"What is the most common company type, and how many are there?","SELECT TYPE ,  count(*) FROM operate_company GROUP BY TYPE ORDER BY count(*) DESC LIMIT 1",operate_company
+formula_1,What is the id and stop number for each driver that has a shorter pit stop than the driver in the race with id 841?,"SELECT DISTINCT driverid ,  STOP FROM pitstops WHERE duration  <  (SELECT max(duration) FROM pitstops WHERE raceid  =  841)",pitstops
+formula_1,What are the names of races held between 2009 and 2011?,SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011,races
+formula_1,What are the names of all the races that occurred in the year 2017?,SELECT name FROM races WHERE YEAR = 2017,races
+formula_1,What are the different names of all the races in reverse alphabetical order?,SELECT DISTINCT name FROM races ORDER BY name DESC,races
+geo,what is the highest elevation in the united states,SELECT MAX ( highest_elevation ) FROM highlow;,highlow
+geo,what rivers flow through illinois,"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",river
+geo,what is the longest river in texas,"SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river WHERE traverse  =  ""texas"" ) AND traverse  =  ""texas"";",river
+geo,name all the rivers in illinois,"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",river
+geo,which is the longest river in usa,SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );,river
+geo,what rivers run through the state with the lowest point in the usa,SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation  =  ( SELECT MIN ( lowest_elevation ) FROM highlow ) );,"river, highlow"
+geo,what state contains the highest point in the us,SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );,highlow
+geo,what states border the ohio river,"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",river
+geo,which states does the ohio run through,"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",river
+geo,what states does the ohio river run through,"SELECT traverse FROM river WHERE river_name  =  ""ohio"";",river
+geo,how long is the rio grande river in miles,"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",river
+geo,what is the longest river in the united states,SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );,river
+geo,what is the shortest river,SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MIN ( LENGTH ) FROM river );,river
+geo,how long is the rio grande,"SELECT LENGTH FROM river WHERE river_name  =  ""rio grande"";",river
+geo,which river runs through the most states,SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1;,river
+geo,what are the states through which the longest river runs,SELECT traverse FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );,river
+geo,which state has the highest point,SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );,highlow
+geo,what river flows through illinois,"SELECT river_name FROM river WHERE traverse  =  ""illinois"";",river
+hospital_1,Tell me the distinct block codes where some rooms are available.,SELECT DISTINCT blockcode FROM room WHERE unavailable  =  0,room
+hospital_1,What is the alphabetically ordered list of all distinct medications?,SELECT DISTINCT name FROM medication ORDER BY name,medication
+icfp_1,"Find the titles of all the papers written by ""Jeremy Gibbons""","SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN papers AS t3 ON t2.paperid  =  t3.paperid WHERE  t1.fname  =  ""Jeremy"" AND t1.lname  =  ""Gibbons""","authorship, papers, authors"
+icfp_1,"Find the first names and last names of the authors whose institution affiliation is ""Google"".","SELECT DISTINCT t1.fname ,  t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  ""Google""","authorship, inst, authors"
+icfp_1,"What are the papers published under the institution ""Indiana University""?","SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid  =  t2.paperid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  ""Indiana University""","papers, inst, authorship"
+icfp_1,Find the first names of all the authors ordered in alphabetical order.,SELECT fname FROM authors ORDER BY fname,authors
+icfp_1,Retrieve the title of the paper that has the largest number of authors.,SELECT t2.title FROM authorship AS t1 JOIN papers AS t2 ON t1.paperid  =  t2.paperid WHERE t1.authorder  =  (SELECT max(authorder) FROM authorship),"authorship, papers"
+icfp_1,Count the number of total papers.,SELECT count(*) FROM papers,papers
+icfp_1,Find the country that the most papers are affiliated with.,SELECT t1.country FROM inst AS t1 JOIN authorship AS t2 ON t1.instid  =  t2.instid JOIN papers AS t3 ON t2.paperid  =  t3.paperid GROUP BY t1.country ORDER BY count(*) DESC LIMIT 1,"authorship, inst, papers"
+imdb,"What is the nationality of the actor "" Christoph Waltz "" ?","SELECT nationality FROM actor WHERE name  =  ""Christoph Waltz"";",actor
+imdb,Find all actors from Afghanistan,"SELECT name FROM actor WHERE nationality  =  ""Afghanistan"";",actor
+imdb,Find all actors from Italy born after 1980,"SELECT name FROM actor WHERE birth_year  >  1980 AND nationality  =  ""Italy"";",actor
+inn_1,Find the most popular room in the hotel. The most popular room is the room that had seen the largest number of reservations.,SELECT T2.roomName FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room  =  T2.RoomId GROUP BY T1.Room ORDER BY count(*) DESC LIMIT 1;,"rooms, reservations"
+inn_1,Find the number of times ROY SWEAZY has reserved a room.,"SELECT count(*) FROM Reservations WHERE FirstName = ""ROY"" AND LastName  =  ""SWEAZY"";",reservations
+inn_1,What are the room names and ids of all the rooms that cost more than 160 and can accommodate more than two people.,"SELECT roomName ,  RoomId FROM Rooms WHERE basePrice  >  160 AND maxOccupancy  >  2;",rooms
+inn_1,What are the names and decor of rooms with a king bed? Sort them by their price,"SELECT roomName ,  decor FROM Rooms WHERE bedtype  =  'King' ORDER BY basePrice;",rooms
+inn_1,Find the name of rooms whose price is higher than the average price.,SELECT roomName FROM Rooms WHERE basePrice  >  ( SELECT avg(basePrice) FROM Rooms );,rooms
+inn_1,"For each bed type, find the average room price.","SELECT bedType ,  avg(basePrice) FROM Rooms GROUP BY bedType;",rooms
+inn_1,Which room has the largest number of reservations?,SELECT T2.roomName FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room  =  T2.RoomId GROUP BY T1.Room ORDER BY count(*) DESC LIMIT 1;,"rooms, reservations"
+inn_1,Which room has the highest base price?,"SELECT RoomId ,  roomName FROM Rooms ORDER BY basePrice DESC LIMIT 1;",rooms
+machine_repair,What is the team and starting year for each technician?,"SELECT Team ,  Starting_Year FROM technician",technician
+machine_repair,What is the starting year for the oldest technician?,SELECT Starting_Year FROM technician ORDER BY Age DESC LIMIT 1,technician
+machine_repair,What are the names of the technicians that are assigned to repair machines with more point values than 70?,SELECT T3.Name FROM repair_assignment AS T1 JOIN machine AS T2 ON T1.machine_id  =  T2.machine_id JOIN technician AS T3 ON T1.technician_ID  =  T3.technician_ID WHERE T2.value_points  >  70,"technician, repair_assignment, machine"
+manufactory_1,What are the names of companies with revenue between 100 and 150?,SELECT name FROM manufacturers WHERE revenue BETWEEN 100 AND 150,manufacturers
+manufactory_1,"Find the name, headquarter and revenue of all manufacturers sorted by their revenue in the descending order.","SELECT name ,  headquarter ,  revenue FROM manufacturers ORDER BY revenue DESC",manufacturers
+manufactory_1,"What are the names and headquarters of all manufacturers, ordered by revenue descending?","SELECT name ,  headquarter FROM manufacturers ORDER BY revenue DESC",manufacturers
+manufactory_1,"What are the names, headquarters and founders of the company with the highest revenue?","SELECT name ,  headquarter ,  founder FROM manufacturers ORDER BY revenue DESC LIMIT 1",manufacturers
+manufacturer,Find the id and number of shops for the company that produces the most expensive furniture.,"SELECT t1.manufacturer_id ,  t1.num_of_shops FROM manufacturer AS t1 JOIN furniture_manufacte AS t2 ON t1.manufacturer_id  =  t2.manufacturer_id ORDER BY t2.Price_in_Dollar DESC LIMIT 1","furniture_manufacte, manufacturer"
+manufacturer,Find the average number of factories for the manufacturers that have more than 20 shops.,SELECT avg(Num_of_Factories) FROM manufacturer WHERE num_of_shops  >  20,manufacturer
+medicine_enzyme_interaction,What are the names of enzymes that include the string 'ALA'?,"SELECT name FROM enzyme WHERE name LIKE ""%ALA%""",enzyme
+medicine_enzyme_interaction,What are the names and locations of all enzymes listed?,"SELECT name ,  LOCATION FROM enzyme",enzyme
+medicine_enzyme_interaction,What are the names of enzymes whose product is not 'Heme'?,SELECT name FROM enzyme WHERE product != 'Heme',enzyme
+music_4,Return the average age across all artists.,SELECT avg(Age) FROM artist,artist
+music_4,What are the dates of ceremony and results for each music festival?,"SELECT Date_of_ceremony ,  RESULT FROM music_festival",music_festival
+music_4,What are the categories of music festivals for which there have been more than 1 music festival?,SELECT Category FROM music_festival GROUP BY Category HAVING COUNT(*)  >  1,music_festival
+musical,Who are the nominees who have been nominated more than two times?,SELECT Nominee FROM musical GROUP BY Nominee HAVING COUNT(*)  >  2,musical
+musical,Who is the nominee who has been nominated for the most musicals?,SELECT Nominee FROM musical GROUP BY Nominee ORDER BY COUNT(*) DESC LIMIT 1,musical
+network_1,What is the grade of each high schooler?,SELECT grade FROM Highschooler,highschooler
+network_1,What is Kyle's id?,"SELECT ID FROM Highschooler WHERE name  =  ""Kyle""",highschooler
+network_1,"What are the names of high schoolers who have likes, and how many likes does each have?","SELECT T2.name ,  count(*) FROM Likes AS T1 JOIN Highschooler AS T2 ON T1.student_id  =  T2.id GROUP BY T1.student_id","likes, highschooler"
+perpetrator,"What are the names of perpetrators whose country is not ""China""?","SELECT T1.Name FROM people AS T1 JOIN perpetrator AS T2 ON T1.People_ID  =  T2.People_ID WHERE T2.Country != ""China""","people, perpetrator"
+perpetrator,What are the names of people in ascending order of height?,SELECT Name FROM People ORDER BY Height ASC,people
+perpetrator,What are the heights of perpetrators in descending order of the number of people they injured?,SELECT T1.Height FROM people AS T1 JOIN perpetrator AS T2 ON T1.People_ID  =  T2.People_ID ORDER BY T2.Injured DESC,"people, perpetrator"
+product_catalog,"Find the attribute data type for the attribute named ""Green"".","SELECT attribute_data_type FROM Attribute_Definitions WHERE attribute_name  =  ""Green""",attribute_definitions
+product_catalog,Give me the average and minimum price (in Euro) of the products.,"SELECT avg(price_in_euros) ,  min(price_in_euros) FROM catalog_contents",catalog_contents
+product_catalog,Which attribute definitions have attribute value 0? Give me the attribute name and attribute ID.,"SELECT t1.attribute_name ,  t1.attribute_id FROM Attribute_Definitions AS t1 JOIN Catalog_Contents_Additional_Attributes AS t2 ON t1.attribute_id  =  t2.attribute_id WHERE t2.attribute_value  =  0","attribute_definitions, catalog_contents_additional_attributes"
+protein_institute,List the names of buildings with at least 200 feet of height and with at least 20 floors.,SELECT name FROM building WHERE height_feet  >=  200 AND floors  >=  20,building
+protein_institute,Show the names of buildings except for those having an institution founded in 2003.,SELECT name FROM building EXCEPT SELECT T1.name FROM building AS T1 JOIN institution AS T2 ON T1.building_id  =  T2.building_id WHERE T2.founded  =  2003,"building, institution"
+race_track,"Return the name, location, and seating of the track that was opened in the most recent year.","SELECT name ,  LOCATION ,  seating FROM track ORDER BY year_opened DESC LIMIT 1",track
+race_track,"What are the names, classes, and dates for all races?","SELECT name ,  CLASS ,  date FROM race",race
+race_track,List the race class with at least two races.,SELECT CLASS FROM race GROUP BY CLASS HAVING count(*)  >=  2,race
+race_track,"What are the names and seatings for all tracks opened after 2000, ordered by seating?","SELECT name ,  seating FROM track WHERE year_opened  >  2000 ORDER BY seating",track
+race_track,Give the class of races that is most common.,SELECT CLASS FROM race GROUP BY CLASS ORDER BY count(*) DESC LIMIT 1,race
+restaurants,What is the best place in san francisco for french food ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""san francisco"" AND t1.food_type  =  ""french"" AND t1.rating  =  ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""san francisco"" AND t1.food_type  =  ""french"" );","location, restaurant"
+restaurants,give me some good arabic restaurants in mountain view ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""mountain view"" AND t1.food_type  =  ""arabic"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,give me some restaurants good for arabic food in mountain view ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""mountain view"" AND t1.food_type  =  ""arabic"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,how many chinese places are there in the bay area ?,"SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.region  =  ""bay area"" AND t1.food_type  =  ""chinese"";","geographic, restaurant"
+restaurants,where is a good french restaurant in the yosemite and mono lake area ?,"SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  ""yosemite and mono lake area"" AND t1.food_type  =  ""french"" AND t1.rating  >  2.5;","geographic, location, restaurant"
+restaurants,what is the best american restaurant in the bay area ?,"SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  ""bay area"" AND t1.food_type  =  ""american"" AND t1.rating  =  ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.region  =  ""bay area"" AND t1.food_type  =  ""american"" );","geographic, location, restaurant"
+restaurants,what are some good restaurants on bethel island rd in bethel island ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""bethel island"" AND t2.street_name  =  ""bethel island rd"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,what are some good restaurants in the yosemite and mono lake area for french food ?,"SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  ""yosemite and mono lake area"" AND t1.food_type  =  ""french"" AND t1.rating  >  2.5;","geographic, location, restaurant"
+restaurants,give me some good arabics on buchanan in san francisco ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""san francisco"" AND t2.street_name  =  ""buchanan"" AND t1.food_type  =  ""arabic"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,where is a restaurant on buchanan in san francisco that serves good arabic food ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""san francisco"" AND t2.street_name  =  ""buchanan"" AND t1.food_type  =  ""arabic"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,how many jamerican cuisine are there in santa cruz county ?,"SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.county  =  ""santa cruz county"" AND t1.name  =  ""jamerican cuisine"";","geographic, restaurant"
+restaurants,where is a good arabic restaurant on buchanan in san francisco ?,"SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  ""san francisco"" AND t2.street_name  =  ""buchanan"" AND t1.food_type  =  ""arabic"" AND t1.rating  >  2.5;","location, restaurant"
+restaurants,where is a good restaurant in the yosemite and mono lake area for french food ?,"SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  ""yosemite and mono lake area"" AND t1.food_type  =  ""french"" AND t1.rating  >  2.5;","geographic, location, restaurant"
+ship_1,What are the ranks of captains that are both in the Cutter and Armed schooner classes?,SELECT rank FROM captain WHERE CLASS  =  'Cutter' INTERSECT SELECT rank FROM captain WHERE CLASS  =  'Armed schooner',captain
+ship_1,how many ships are there?,SELECT count(*) FROM ship,ship
+ship_1,Count the number of captains younger than 50 of each rank.,"SELECT count(*) ,  rank FROM captain WHERE age  <  50 GROUP BY rank",captain
+ship_1,What is the name of the ship that is commanded by the youngest captain?,SELECT t1.name FROM ship AS t1 JOIN captain AS t2 ON t1.ship_id  =  t2.ship_id ORDER BY t2.age LIMIT 1,"captain, ship"
+ship_1,Return the name of the youngest captain.,SELECT name FROM captain ORDER BY age LIMIT 1,captain
+storm_record,What are the names of regions that were not affected?,SELECT region_name FROM region WHERE region_id NOT IN (SELECT region_id FROM affected_region),"region, affected_region"
+storm_record,Return the names of all regions other than Denmark.,SELECT region_name FROM region WHERE region_name != 'Denmark',region
+student_1,"For each grade 0 classroom, report the total number of students.","SELECT classroom ,  count(*) FROM list WHERE grade  =  ""0"" GROUP BY classroom",list
+student_1,"For each classroom, report the classroom number and the number of grades using it.","SELECT classroom ,  count(DISTINCT grade) FROM list GROUP BY classroom",list
+student_1,What are the first names of students in room 108?,SELECT firstname FROM list WHERE classroom  =  108,list
+student_1,"For each classroom, show the classroom number and count the number of distinct grades that use the room.","SELECT classroom ,  count(DISTINCT grade) FROM list GROUP BY classroom",list
+tracking_share_transactions,"Show the number of transactions with transaction type code ""SALE"" for different investors if it is larger than 0.","SELECT investor_id ,  COUNT(*) FROM TRANSACTIONS WHERE transaction_type_code  =  ""SALE"" GROUP BY investor_id",transactions
+tracking_share_transactions,Show all transaction ids with transaction code 'PUR'.,SELECT transaction_id FROM TRANSACTIONS WHERE transaction_type_code  =  'PUR',transactions
+tracking_share_transactions,Show details of all investors if they make any transaction with share count greater than 100.,SELECT T1.Investor_details FROM  INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id  =  T2.investor_id WHERE T2.share_count  >  100,"transactions, investors"
+tracking_share_transactions,Show the number of transactions for different investors.,"SELECT investor_id ,  COUNT(*) FROM TRANSACTIONS GROUP BY investor_id",transactions
+university_basketball,Return the founded year for the school with the largest enrollment.,SELECT founded FROM university ORDER BY enrollment DESC LIMIT 1,university
+university_basketball,What are the enrollment and primary conference for the university which was founded the earliest?,"SELECT enrollment ,  primary_conference FROM university ORDER BY founded LIMIT 1",university
+university_basketball,"What are the different affiliations, and how many schools with each have an enrollment size of above 20000?","SELECT count(*) ,  affiliation FROM university WHERE enrollment  >  20000 GROUP BY affiliation",university
+wine_1,Find the names of all wines produced in 2008.,"SELECT Name FROM WINE WHERE YEAR  =  ""2008""",wine
+wine_1,What are the names and scores of all wines?,"SELECT Name ,  Score FROM WINE",wine
+wine_1,What is the winery at which the wine with the highest score was made?,SELECT Winery FROM WINE ORDER BY SCORE LIMIT 1,wine
+wine_1,Which 3 wineries produce the most wines made from white grapes?,"SELECT T2.Winery FROM GRAPES AS T1 JOIN WINE AS T2 ON T1.GRAPE  =  T2.GRAPE WHERE T1.Color  =  ""White"" GROUP BY T2.Winery ORDER BY count(*) DESC LIMIT 3","grapes, wine"
+wine_1,What are the distinct names of wines that have appellations in the North Coast area?,"SELECT DISTINCT T2.Name FROM APPELLATIONs AS T1 JOIN WINE AS T2 ON T1.Appelation  =  T2.Appelation WHERE T1.Area  =  ""North Coast""","wine, appellations"
+wine_1,Find the wineries that have at least four wines.,SELECT Winery FROM WINE GROUP BY Winery HAVING count(*)  >=  4,wine
+wine_1,What are the average prices and cases of wines produced in the year of 2009 and made of Zinfandel grape?,"SELECT AVG(Price) ,  AVG(Cases) FROM WINE WHERE YEAR  =  2009 AND Grape  =  ""Zinfandel""",wine
+wine_1,What are the names of all wines produced in 2008?,"SELECT Name FROM WINE WHERE YEAR  =  ""2008""",wine
+wine_1,"What are the names of wines, sorted in alphabetical order?",SELECT DISTINCT Name FROM WINE ORDER BY Name,wine
+wrestler,What are the times of elimination for wrestlers with over 50 days held?,SELECT T1.Time FROM elimination AS T1 JOIN wrestler AS T2 ON T1.Wrestler_ID  =  T2.Wrestler_ID WHERE T2.Days_held  >  50,"elimination, wrestler"
+wrestler,Show the reign and days held of wrestlers.,"SELECT Reign ,  Days_held FROM wrestler",wrestler
+wrestler,Return the name of the wrestler who had the lowest number of days held.,SELECT Name FROM wrestler ORDER BY Days_held ASC LIMIT 1,wrestler
+wrestler,Which teams had more than 3 eliminations?,SELECT Team FROM elimination GROUP BY Team HAVING COUNT(*)  >  3,elimination
+wta_1,How many distinct countries do players come from?,SELECT count(DISTINCT country_code) FROM players,players
+wta_1,"What are the full names of all left handed players, in order of birth date?","SELECT first_name ,  last_name FROM players WHERE hand  =  'L' ORDER BY birth_date",players
+wta_1,What are the codes of countries with more than 50 players?,SELECT country_code FROM players GROUP BY country_code HAVING count(*)  >  50,players
+yelp,"Find all Apple Store in "" Los Angeles ""","SELECT business_id FROM business WHERE city  =  ""Los Angeles"" AND name  =  ""Apple Store"";",business
+yelp,"List the addresses of all Walmart in "" Los Angeles ""","SELECT full_address FROM business WHERE city  =  ""Los Angeles"" AND name  =  ""Walmart"";",business
+yelp,How many tips have been written in 2015,SELECT COUNT ( DISTINCT text ) FROM tip WHERE YEAR  =  2015;,tip

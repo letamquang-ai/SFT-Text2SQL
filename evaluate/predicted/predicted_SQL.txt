@@ -1,0 +1,298 @@
+SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB" AND t2.year > 2000
+SELECT YEAR FROM publication WHERE title = "Making database systems usable"
+SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = "Databases"
+SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1
+SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB"
+SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB" AND t2.year > 2000
+SELECT YEAR FROM publication WHERE title = "Making database systems usable"
+SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = "Databases"
+SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1
+SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB"
+SELECT * FROM organization WHERE continent > 2000
+SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid = t1.kid JOIN publication AS t4 ON t4.pid = t2.pid JOIN journal AS t3 ON t4.jid = t3.jid WHERE t3.name = "PVLDB" AND t1.keyword = "Keyword search"
+SELECT T1.booking_start_date , T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T2.bedroom_count > 2
+SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = "Provisional"
+SELECT min(bathroom_count) , max(bathroom_count) FROM Apartments
+SELECT apt_type_code , max(room_count) , min(room_count) FROM Apartments GROUP BY apt_type_code
+SELECT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = "Confirmed"
+SELECT sum(duration) , max(duration) FROM trip WHERE bike_id = 636
+SELECT cloud_cover FROM weather WHERE zip_code = 94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3
+SELECT DISTINCT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code = T2.zip_code WHERE avg(mean_temperature_f) > 60
+SELECT id FROM trip ORDER BY duration LIMIT 1
+SELECT DISTINCT start_station_name FROM trip WHERE duration < 100
+SELECT zip , max_temperature , date FROM daily WHERE max_temperature >= 80
+SELECT name , operating_system FROM web_client_accelerator WHERE connection != 'Broadband'
+SELECT count(*) FROM web_client_accelerator WHERE id NOT IN (SELECT accelerator_id FROM accelerator_compatible_browser)
+SELECT name , LOCATION FROM cinema WHERE capacity > (SELECT avg(capacity) FROM cinema)
+SELECT LOCATION , COUNT(*) FROM cinema GROUP BY LOCATION
+SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)
+SELECT T1.department_name , T2.building FROM departments AS T1 JOIN department_stores AS T2 ON T1.dept_store_id = T2.dept_store_id ORDER BY T1.budget DESC LIMIT 1
+SELECT count(*) FROM classroom WHERE building != 'Lamberton'
+SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.' AND salary > 80000
+SELECT dept_name FROM instructor WHERE name = 'Soisalon-Sorofa'
+SELECT count(*) , avg(salary) FROM instructor WHERE dept_name = (SELECT dept_name FROM department ORDER BY budget DESC LIMIT 1)
+SELECT T2.name , T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id = T2.id JOIN student AS T3 ON T1.s_id = T3.id WHERE T3.dept_name = 'Math'
+SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)
+SELECT max(capacity) , avg(capacity) FROM building GROUP BY buildingId
+SELECT avg(age) , min(age) , max(age) FROM singer WHERE country = 'France'
+SELECT count(*) , country FROM singer GROUP BY country
+SELECT campus FROM campuses WHERE YEAR < 1800
+SELECT count(*) FROM csu_fees WHERE campusfee > (SELECT avg(campusfee) FROM csu_fees)
+SELECT T1.campus FROM campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus GROUP BY T1.campus ORDER BY sum(T2.degrees) DESC LIMIT 1
+SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus = t2.id WHERE t2.campus = "San Francisco State University" AND t1.year = 2000
+SELECT campus FROM campuses WHERE faculty BETWEEN 600 AND 1000 AND YEAR = 2004
+SELECT campus FROM campuses WHERE YEAR = 1958
+SELECT campus FROM campuses WHERE county = "Los Angeles"
+SELECT date_valid_from , date_valid_to FROM Customers_cards WHERE card_number = 4560596484842
+SELECT customer_id , count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1
+SELECT count(DISTINCT card_type_code) FROM Customers_Cards
+SELECT T1.staff_id , T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Department Manager"
+SELECT product_id , product_type_code FROM products ORDER BY product_price LIMIT 1
+SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Sales Person" EXCEPT SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Clerical Staff"
+SELECT T1.staff_name , T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1
+SELECT max(product_price) , min(product_price) , product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code
+SELECT avg(total_amount_purchased) , avg(total_value_purchased) FROM Product_Suppliers WHERE supplier_id = (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)
+SELECT count(DISTINCT product_type_code) FROM products
+SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*) > 1
+SELECT T1.date_of_treatment , T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id
+SELECT DISTINCT T1.date_arrived , T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.date_departed IS NOT NULL
+SELECT email_address , cell_number , home_phone FROM professionals
+SELECT DISTINCT T1.name FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id GROUP BY T1.dog_id HAVING sum(T2.cost_of_treatment) <= 1000
+SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )
+SELECT T1.name , T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.breed_code = ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )
+SELECT Comptroller , COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1
+SELECT Lieutenant_Governor , Comptroller FROM party WHERE Party = "Democratic"
+SELECT T2.Delegate , T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = T2.District
+SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)
+SELECT Party FROM party GROUP BY Party HAVING COUNT(*) >= 2
+SELECT avg(Population) FROM county
+SELECT T2.Party , COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party = T2.Party_ID GROUP BY T1.Party
+SELECT T1.name , T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id = T2.company_id
+SELECT name , count(*) FROM organization GROUP BY name ORDER BY count(*) DESC LIMIT 1
+SELECT driverid , STOP FROM pitstops WHERE duration < (SELECT min(duration) FROM pitstops WHERE raceid = 841)
+SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011
+SELECT name FROM races WHERE YEAR = 2017
+SELECT name FROM races ORDER BY name DESC
+SELECT MAX ( highest_elevation ) FROM highlow
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river WHERE traverse = "texas" ) AND traverse = "texas"
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation = ( SELECT MIN ( lowest_elevation ) FROM highlow ) )
+SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT LENGTH FROM river WHERE river_name = "rio grande"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MIN ( LENGTH ) FROM river )
+SELECT LENGTH FROM river WHERE river_name = "rio grande"
+SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1
+SELECT traverse FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT DISTINCT blockcode FROM room WHERE unavailable = 0
+SELECT DISTINCT name FROM medication ORDER BY name
+SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN papers AS t3 ON t2.paperid = t3.paperid WHERE t1.fname = "Jeremy" AND t1.lname = "Gibbons"
+SELECT DISTINCT t1.fname , t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = "Google"
+SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = "Indiana University"
+SELECT fname FROM authors ORDER BY fname
+SELECT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid GROUP BY t2.paperid ORDER BY count(*) DESC LIMIT 1
+SELECT count(*) FROM organization
+SELECT country FROM inst GROUP BY country ORDER BY count(*) DESC LIMIT 1
+SELECT nationality FROM actor WHERE name = "Christoph Waltz"
+SELECT name FROM actor WHERE nationality = "Afghanistan"
+SELECT name FROM actor WHERE birth_year > 1980 AND nationality = "Italy"
+SELECT T2.roomId FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room = T2.RoomId GROUP BY T1.Room ORDER BY count(T1.Code) DESC LIMIT 1
+SELECT count(*) FROM Reservations WHERE FirstName = "ROY" AND LastName = "SWEAZY"
+SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB" AND t2.year > 2000
+SELECT YEAR FROM publication WHERE title = "Making database systems usable"
+SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = "Databases"
+SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1
+SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = "PVLDB"
+SELECT * FROM organization WHERE continent > 2000
+SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid = t1.kid JOIN publication AS t4 ON t4.pid = t2.pid JOIN journal AS t3 ON t4.jid = t3.jid WHERE t3.name = "PVLDB" AND t1.keyword = "Keyword search"
+SELECT T1.booking_start_date , T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T2.bedroom_count > 2
+SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = "Provisional"
+SELECT min(bathroom_count) , max(bathroom_count) FROM Apartments
+SELECT apt_type_code , max(room_count) , min(room_count) FROM Apartments GROUP BY apt_type_code
+SELECT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = "Confirmed"
+SELECT sum(duration) , max(duration) FROM trip WHERE bike_id = 636
+SELECT cloud_cover FROM weather WHERE zip_code = 94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3
+SELECT DISTINCT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code = T2.zip_code WHERE avg(mean_temperature_f) > 60
+SELECT id FROM trip ORDER BY duration LIMIT 1
+SELECT DISTINCT start_station_name FROM trip WHERE duration < 100
+SELECT zip , max_temperature , date FROM daily WHERE max_temperature >= 80
+SELECT name , operating_system FROM web_client_accelerator WHERE connection != 'Broadband'
+SELECT count(*) FROM web_client_accelerator WHERE id NOT IN (SELECT accelerator_id FROM accelerator_compatible_browser)
+SELECT name , LOCATION FROM cinema WHERE capacity > (SELECT avg(capacity) FROM cinema)
+SELECT LOCATION , COUNT(*) FROM cinema GROUP BY LOCATION
+SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)
+SELECT T1.department_name , T2.building FROM departments AS T1 JOIN department_stores AS T2 ON T1.dept_store_id = T2.dept_store_id ORDER BY T1.budget DESC LIMIT 1
+SELECT count(*) FROM classroom WHERE building != 'Lamberton'
+SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.' AND salary > 80000
+SELECT dept_name FROM instructor WHERE name = 'Soisalon-Sorofa'
+SELECT count(*) , avg(salary) FROM instructor WHERE dept_name = (SELECT dept_name FROM department ORDER BY budget DESC LIMIT 1)
+SELECT T2.name , T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id = T2.id JOIN student AS T3 ON T1.s_id = T3.id WHERE T3.dept_name = 'Math'
+SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)
+SELECT max(capacity) , avg(capacity) FROM building GROUP BY buildingId
+SELECT avg(age) , min(age) , max(age) FROM singer WHERE country = 'France'
+SELECT count(*) , country FROM singer GROUP BY country
+SELECT campus FROM campuses WHERE YEAR < 1800
+SELECT count(*) FROM csu_fees WHERE campusfee > (SELECT avg(campusfee) FROM csu_fees)
+SELECT T1.campus FROM campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus GROUP BY T1.campus ORDER BY sum(T2.degrees) DESC LIMIT 1
+SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus = t2.id WHERE t2.campus = "San Francisco State University" AND t1.year = 2000
+SELECT campus FROM campuses WHERE faculty BETWEEN 600 AND 1000 AND YEAR = 2004
+SELECT campus FROM campuses WHERE YEAR = 1958
+SELECT campus FROM campuses WHERE county = "Los Angeles"
+SELECT date_valid_from , date_valid_to FROM Customers_cards WHERE card_number = 4560596484842
+SELECT customer_id , count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1
+SELECT count(DISTINCT card_type_code) FROM Customers_Cards
+SELECT T1.staff_id , T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Department Manager"
+SELECT product_id , product_type_code FROM products ORDER BY product_price LIMIT 1
+SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Sales Person" EXCEPT SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = "Clerical Staff"
+SELECT T1.staff_name , T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1
+SELECT max(product_price) , min(product_price) , product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code
+SELECT avg(total_amount_purchased) , avg(total_value_purchased) FROM Product_Suppliers WHERE supplier_id = (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)
+SELECT count(DISTINCT product_type_code) FROM products
+SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*) > 1
+SELECT T1.date_of_treatment , T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id
+SELECT DISTINCT T1.date_arrived , T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.date_departed IS NOT NULL
+SELECT email_address , cell_number , home_phone FROM professionals
+SELECT DISTINCT T1.name FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id GROUP BY T1.dog_id HAVING sum(T2.cost_of_treatment) <= 1000
+SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )
+SELECT T1.name , T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.breed_code = ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )
+SELECT Comptroller , COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1
+SELECT Lieutenant_Governor , Comptroller FROM party WHERE Party = "Democratic"
+SELECT T2.Delegate , T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = T2.District
+SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)
+SELECT Party FROM party GROUP BY Party HAVING COUNT(*) >= 2
+SELECT avg(Population) FROM county
+SELECT T2.Party , COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party = T2.Party_ID GROUP BY T1.Party
+SELECT T1.name , T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id = T2.company_id
+SELECT name , count(*) FROM organization GROUP BY name ORDER BY count(*) DESC LIMIT 1
+SELECT driverid , STOP FROM pitstops WHERE duration < (SELECT min(duration) FROM pitstops WHERE raceid = 841)
+SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011
+SELECT name FROM races WHERE YEAR = 2017
+SELECT name FROM races ORDER BY name DESC
+SELECT MAX ( highest_elevation ) FROM highlow
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river WHERE traverse = "texas" ) AND traverse = "texas"
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation = ( SELECT MIN ( lowest_elevation ) FROM highlow ) )
+SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT traverse FROM river WHERE river_name = "ohio"
+SELECT LENGTH FROM river WHERE river_name = "rio grande"
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT river_name FROM river WHERE LENGTH = ( SELECT MIN ( LENGTH ) FROM river )
+SELECT LENGTH FROM river WHERE river_name = "rio grande"
+SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1
+SELECT traverse FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )
+SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )
+SELECT river_name FROM river WHERE traverse = "illinois"
+SELECT DISTINCT blockcode FROM room WHERE unavailable = 0
+SELECT DISTINCT name FROM medication ORDER BY name
+SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN papers AS t3 ON t2.paperid = t3.paperid WHERE t1.fname = "Jeremy" AND t1.lname = "Gibbons"
+SELECT DISTINCT t1.fname , t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = "Google"
+SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = "Indiana University"
+SELECT fname FROM authors ORDER BY fname
+SELECT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid GROUP BY t2.paperid ORDER BY count(*) DESC LIMIT 1
+SELECT count(*) FROM organization
+SELECT country FROM inst GROUP BY country ORDER BY count(*) DESC LIMIT 1
+SELECT nationality FROM actor WHERE name = "Christoph Waltz"
+SELECT name FROM actor WHERE nationality = "Afghanistan"
+SELECT name FROM actor WHERE birth_year > 1980 AND nationality = "Italy"
+SELECT T2.roomId FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room = T2.RoomId GROUP BY T1.Room ORDER BY count(T1.Code) DESC LIMIT 1
+SELECT count(*) FROM Reservations WHERE FirstName = "ROY" AND LastName = "SWEAZY"
+SELECT * FROM organization WHERE continent > 2000
+SELECT roomName , decor FROM Rooms WHERE bedtype = 'King' ORDER BY basePrice
+SELECT roomName FROM Rooms WHERE basePrice > (SELECT avg(basePrice) FROM Rooms)
+SELECT bedType , avg(basePrice) FROM Rooms GROUP BY bedType
+SELECT room FROM reservations GROUP BY room ORDER BY count(*) DESC LIMIT 1
+SELECT roomName FROM Rooms ORDER BY basePrice DESC LIMIT 1
+SELECT Team , Starting_Year FROM technician
+SELECT Starting_Year FROM technician ORDER BY Age DESC LIMIT 1
+SELECT T3.Name FROM repair_assignment AS T1 JOIN machine AS T2 ON T1.machine_id = T2.machine_id JOIN technician AS T3 ON T1.technician_ID = T3.technician_ID WHERE T2.value_points > 70
+SELECT name FROM manufacturers WHERE revenue BETWEEN 100 AND 150
+SELECT name , headquarter , revenue FROM manufacturers ORDER BY revenue DESC
+SELECT name , headquarter FROM manufacturers ORDER BY revenue DESC
+SELECT name , headquarter , founder FROM manufacturers ORDER BY revenue DESC LIMIT 1
+SELECT T1.Shop_id , count(*) FROM shop AS T1 JOIN furniture AS T2 ON T1.Shop_id = T2.Shop_id JOIN furniture_manufacte AS T3 ON T2.Furniture_ID = T3.Furniture_ID GROUP BY T1.Shop_id ORDER BY max(T3.Price_in_Dollar) DESC LIMIT 1
+SELECT avg(num_of_shops) FROM manufacturer WHERE num_of_shops > 20
+SELECT name FROM enzyme WHERE name LIKE '%ALA%'
+SELECT name , LOCATION FROM enzyme
+SELECT name FROM enzyme WHERE product != 'Heme'
+SELECT avg(Age) FROM artist
+SELECT Date_of_ceremony , RESULT FROM music_festival
+SELECT Category FROM music_festival GROUP BY Category HAVING COUNT(*) > 1
+SELECT nominee FROM nomina WHERE nomination_count > 2
+SELECT Nominee FROM musical GROUP BY Nominee ORDER BY COUNT(*) DESC LIMIT 1
+SELECT grade FROM Highschooler
+SELECT id FROM person WHERE name = "Kyle"
+SELECT name , num_likes FROM Highschooler
+SELECT Name FROM perpetrator WHERE Country != "China"
+SELECT name FROM teacher ORDER BY height ASC
+SELECT Height FROM perpetrator ORDER BY Injured DESC
+SELECT attribute_data_type FROM Attribute_Definitions WHERE attribute_name = "Green"
+SELECT avg(unit_price) , min(unit_price) FROM products
+SELECT attribute_name , attribute_id FROM Attribute_Definitions WHERE attribute_value = 0
+SELECT name FROM building WHERE height_feet >= 200 AND floor_count >= 20
+SELECT name FROM organization WHERE founding_year != 2003
+SELECT name , LOCATION , seating FROM track ORDER BY year_opened DESC LIMIT 1
+SELECT name , CLASS , date FROM race
+SELECT CLASS FROM race GROUP BY CLASS HAVING count(*) >= 2
+SELECT name , seating FROM track WHERE year_opened > 2000 ORDER BY seating
+SELECT race FROM race GROUP BY race ORDER BY count(*) DESC LIMIT 1
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "san francisco" AND t1.food_type = "french" AND t1.rating = ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "san francisco" AND t1.food_type = "french" )
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "mountain view" AND t1.food_type = "arabic" AND t1.rating > 2.5
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "mountain view" AND t1.food_type = "arabic" AND t1.rating > 2.5
+SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.region = "bay area" AND t1.food_type = "chinese"
+SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = "yosemite and mono lake area" AND t1.food_type = "french" AND t1.rating > 2.5
+SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = "bay area" AND t1.food_type = "american" AND t1.rating = ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.region = "bay area" AND t1.food_type = "american" )
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "bethel island" AND t2.street_name = "bethel island rd" AND t1.rating > 2.5
+SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = "yosemite and mono lake area" AND t1.food_type = "french" AND t1.rating > 2.5
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "san francisco" AND t2.street_name = "buchanan" AND t1.food_type = "arabic" AND t1.rating > 2.5
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "san francisco" AND t2.street_name = "buchanan" AND t1.food_type = "arabic" AND t1.rating > 2.5
+SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.county = "santa cruz county" AND t1.food_type = "jamerican cuisine"
+SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = "san francisco" AND t2.street_name = "buchanan" AND t1.food_type = "arabic" AND t1.rating > 2.5
+SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = "yosemite and mono lake area" AND t1.food_type = "french" AND t1.rating > 2.5
+SELECT rank FROM captain WHERE CLASS = 'Cutter' INTERSECT SELECT rank FROM captain WHERE CLASS = 'Armed schooner'
+SELECT count(*) FROM ship
+SELECT count(*) , rank FROM captain WHERE age < 50 GROUP BY rank
+SELECT t1.name FROM ship AS t1 JOIN captain AS t2 ON t1.ship_id = t2.ship_id ORDER BY t2.age LIMIT 1
+SELECT name FROM captain ORDER BY age LIMIT 1
+SELECT region_name FROM region WHERE region_id NOT IN (SELECT region_id FROM affected_region)
+SELECT region_name FROM region WHERE region_name != 'Denmark'
+SELECT count(*) , grade FROM list WHERE classroom = "0" GROUP BY grade
+SELECT classroom , count(*) FROM list GROUP BY classroom
+SELECT DISTINCT firstname FROM list WHERE classroom = 108
+SELECT classroom , count(DISTINCT grade) FROM list GROUP BY classroom
+SELECT T2.investor_id , COUNT(*) FROM INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id = T2.investor_id WHERE T2.transaction_type_code = "SALE" GROUP BY T2.investor_id HAVING COUNT(*) > 0
+SELECT transaction_id FROM TRANSACTIONS WHERE transaction_type_code = 'PUR'
+SELECT T1.Investor_details FROM INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id = T2.investor_id WHERE T2.share_count > 100
+SELECT count(*) , investor_id FROM TRANSACTIONS GROUP BY investor_id
+SELECT founded FROM university ORDER BY enrollment DESC LIMIT 1
+SELECT enrollment , primary_conference FROM university ORDER BY founded LIMIT 1
+SELECT count(*) , affiliation FROM university WHERE enrollment > 20000 GROUP BY affiliation
+SELECT Name FROM WINE WHERE YEAR = 2008
+SELECT Name , Score FROM WINE
+SELECT Winery FROM WINE ORDER BY SCORE LIMIT 1
+SELECT Winery FROM WINE WHERE Grape = "White" GROUP BY Winery ORDER BY COUNT(*) DESC LIMIT 3
+SELECT DISTINCT T2.Name FROM APPELLATIONs AS T1 JOIN WINE AS T2 ON T1.Appelation = T2.Appelation WHERE T1.Area = "North Coast"
+SELECT Winery FROM WINE GROUP BY Winery HAVING count(*) >= 4
+SELECT avg(Price) , avg(Cases) FROM WINE WHERE YEAR = 2009 AND Grape = "Zinfandel"
+SELECT Name FROM WINE WHERE YEAR = 2008
+SELECT DISTINCT Name FROM WINE ORDER BY Name
+SELECT Days_held FROM wrestler WHERE Days_held > 50
+SELECT Reign , Days_held FROM wrestler
+SELECT Name FROM wrestler ORDER BY Days_held ASC LIMIT 1
+SELECT Team FROM elimination GROUP BY Team HAVING COUNT(*) > 3
+SELECT count(DISTINCT country_code) FROM players
+SELECT first_name , last_name FROM players WHERE hand = 'Left' ORDER BY birth_date
+SELECT country_code FROM players GROUP BY country_code HAVING count(*) > 50
+SELECT name FROM store WHERE city = "Los Angeles" AND name = "Apple"
+SELECT homepage FROM organization WHERE name = "Walmart" AND continent = "Los Angeles"
+SELECT COUNT ( DISTINCT text ) FROM tip WHERE YEAR = 2015

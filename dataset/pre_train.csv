@@ -1,0 +1,1780 @@
+reference_tables,predicted_tables
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+organization,organization
+organization,organization
+"domain, domain_publication, publication","publication, domain_publication, domain"
+"domain_publication, publication, organization, author, domain, domain_author","domain_publication, publication, author, organization, domain, domain_author"
+"publication, journal","publication, journal"
+"domain, domain_publication, publication","publication, domain_publication, domain"
+organization,organization
+publication,publication
+"publication, journal","publication, journal"
+"publication, journal","publication, journal"
+"domain, domain_publication, publication","publication, domain_publication, domain"
+publication,publication
+publication,publication
+"publication, journal","publication, journal"
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+publication,publication
+"keyword, publication_keyword, publication","publication_keyword, publication, keyword"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+"publication, journal","publication, journal"
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+"organization, author","author, organization"
+"keyword, publication_keyword, publication","publication_keyword, publication, keyword"
+"keyword, domain_keyword, domain","keyword, domain, domain_keyword"
+"publication, journal","publication, journal"
+"organization, author",None
+organization,organization
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+publication,publication
+"domain, author, domain_author","author, domain_author, domain"
+"publication, journal","publication, journal"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+publication,publication
+keyword,keyword
+"publication, journal","publication, journal"
+journal,journal
+"keyword, publication_keyword, publication","publication_keyword, publication, keyword"
+"keyword, publication_keyword, publication","publication_keyword, publication, keyword"
+"publication, journal","publication, journal"
+"organization, author","author, organization"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+publication,publication
+keyword,keyword
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+publication,None
+"keyword, publication_keyword, publication","publication_keyword, publication, keyword"
+publication,publication
+"publication, journal","publication, journal"
+"domain, domain_publication, publication","publication, domain_publication, domain"
+"domain, organization, author, domain_author","author, organization, domain_author, domain"
+"publication, journal","publication, journal"
+"publication, cite",publication
+author,author
+"publication, journal","publication, journal"
+"publication, journal","publication, journal"
+publication,publication
+publication,publication
+organization,organization
+"keyword, publication_keyword, publication, journal","publication_keyword, publication, keyword, journal"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartment_bookings,apartment_bookings
+apartments,apartments
+apartment_bookings,apartment_bookings
+apartments,apartments
+apartments,apartments
+"view_unit_status, apartments","apartments, view_unit_status"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+"view_unit_status, apartments","apartments, view_unit_status"
+apartments,apartments
+apartment_bookings,apartment_bookings
+"apartment_bookings, apartments","apartment_bookings, apartments"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+apartments,apartments
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartment_bookings,apartment_bookings
+apartments,apartments
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartment_bookings,apartment_bookings
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartments,apartments
+apartment_bookings,apartment_bookings
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+mill,mill
+mill,mill
+bridge,bridge
+mill,mill
+mill,mill
+bridge,bridge
+battle,battle
+battle,battle
+battle,battle
+battle,battle
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+weather,weather
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+"weather, trip","trip, weather"
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+"weather, trip","trip, weather"
+trip,trip
+trip,trip
+trip,trip
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+weather,weather
+weather,weather
+trip,trip
+weather,weather
+weather,weather
+trip,trip
+trip,trip
+weather,weather
+trip,trip
+weather,weather
+trip,trip
+trip,trip
+weather,weather
+trip,trip
+weather,weather
+trip,trip
+"weather, trip","trip, weather"
+book,book
+book,book
+book,book
+book,book
+book,book
+book,book
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+browser,browser
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+web_client_accelerator,web_client_accelerator
+web_client_accelerator,web_client_accelerator
+browser,browser
+browser,browser
+browser,browser
+web_client_accelerator,web_client_accelerator
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+"accelerator_compatible_browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator"
+browser,browser
+"accelerator_compatible_browser, browser","accelerator_compatible_browser, browser"
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+"accelerator_compatible_browser, browser, web_client_accelerator","accelerator_compatible_browser, web_client_accelerator, browser"
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+cinema,cinema
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+climber,climber
+happy_hour,happy_hour
+happy_hour,happy_hour
+happy_hour,happy_hour
+instructor,instructor
+instructor,instructor
+"department, instructor","department, instructor"
+"department, instructor, student","department, student, instructor"
+classroom,classroom
+instructor,instructor
+"instructor, advisor","advisor, instructor"
+instructor,instructor
+classroom,classroom
+department,department
+classroom,classroom
+instructor,instructor
+instructor,instructor
+instructor,instructor
+instructor,instructor
+classroom,classroom
+advisor,advisor
+instructor,instructor
+department,department
+classroom,classroom
+"instructor, advisor, student","advisor, student, instructor"
+instructor,instructor
+department,department
+instructor,instructor
+"advisor, student","advisor, student"
+advisor,advisor
+instructor,instructor
+instructor,instructor
+classroom,classroom
+"instructor, advisor, student","advisor, student, instructor"
+department,department
+department,department
+instructor,instructor
+classroom,classroom
+department,department
+student,None
+instructor,instructor
+"student, advisor","advisor, student"
+instructor,instructor
+instructor,instructor
+instructor,instructor
+instructor,instructor
+instructor,instructor
+"instructor, advisor","advisor, instructor"
+instructor,instructor
+department,department
+student,student
+classroom,classroom
+instructor,instructor
+instructor,instructor
+student,student
+classroom,classroom
+instructor,instructor
+classroom,classroom
+student,None
+"instructor, advisor, student","advisor, student, instructor"
+"instructor, advisor, student","advisor, student, instructor"
+"instructor, advisor, student","advisor, student, instructor"
+department,department
+department,department
+"instructor, advisor, student","advisor, student, instructor"
+instructor,instructor
+instructor,instructor
+classroom,classroom
+"student, advisor","advisor, student"
+"instructor, advisor, student","advisor, student, instructor"
+"advisor, student",advisor
+student,student
+classroom,classroom
+instructor,instructor
+student,student
+student,student
+"department, instructor, student","department, student, instructor"
+instructor,instructor
+student,student
+"office_locations, buildings","office_locations, buildings"
+buildings,None
+buildings,None
+buildings,buildings
+buildings,buildings
+buildings,buildings
+buildings,buildings
+"office_locations, buildings","office_locations, buildings"
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+"singer_in_concert, singer","singer_in_concert, singer"
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+"singer_in_concert, singer","singer_in_concert, singer"
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+singer,singer
+"degrees, campuses","campuses, degrees"
+csu_fees,csu_fees
+campuses,campuses
+"degrees, campuses","campuses, degrees"
+"campuses, faculty","faculty, campuses"
+"degrees, campuses","campuses, degrees"
+"degrees, campuses, faculty","faculty, campuses, degrees"
+"degrees, campuses, faculty","faculty, campuses, degrees"
+faculty,faculty
+degrees,degrees
+campuses,campuses
+"csu_fees, campuses","csu_fees, campuses"
+degrees,degrees
+"campuses, faculty","faculty, campuses"
+campuses,campuses
+csu_fees,csu_fees
+csu_fees,csu_fees
+"degrees, campuses, faculty","faculty, campuses, degrees"
+"campuses, faculty","faculty, campuses"
+campuses,campuses
+"enrollments, campuses",None
+"degrees, campuses","campuses, degrees"
+"csu_fees, campuses","csu_fees, campuses"
+csu_fees,csu_fees
+"csu_fees, campuses","csu_fees, campuses"
+"campuses, faculty","faculty, campuses"
+"csu_fees, campuses","csu_fees, campuses"
+campuses,campuses
+"degrees, campuses","campuses, degrees"
+campuses,campuses
+"csu_fees, campuses","csu_fees, campuses"
+faculty,faculty
+"degrees, campuses",degrees
+csu_fees,csu_fees
+"campuses, faculty","faculty, campuses"
+campuses,campuses
+"campuses, faculty","faculty, campuses"
+"csu_fees, campuses","csu_fees, campuses"
+"enrollments, campuses","campuses, enrollments"
+campuses,campuses
+campuses,campuses
+"campuses, faculty","faculty, campuses"
+campuses,campuses
+campuses,campuses
+csu_fees,csu_fees
+"campuses, faculty","faculty, campuses"
+"csu_fees, campuses","csu_fees, campuses"
+"degrees, campuses","campuses, degrees"
+"degrees, campuses","campuses, degrees"
+campuses,campuses
+"degrees, campuses, faculty","faculty, campuses, degrees"
+csu_fees,csu_fees
+campuses,campuses
+campuses,campuses
+campuses,campuses
+campuses,campuses
+"campuses, faculty","faculty, campuses"
+campuses,campuses
+degrees,"campuses, degrees"
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+college,college
+"product_suppliers, products","product_suppliers, products"
+"staff, staff_department_assignments","staff, staff_department_assignments"
+"addresses, customer_addresses",customers
+"customers, customer_orders","customer_orders, customers"
+product_suppliers,product_suppliers
+product_suppliers,product_suppliers
+products,products
+"customers, customer_orders","customer_orders, customers"
+"customers, suppliers","customers, suppliers"
+order_items,order_items
+"customer_orders, products, order_items","order_items, customer_orders, products"
+customers,customers
+products,products
+product_suppliers,product_suppliers
+"addresses, suppliers, supplier_addresses","addresses, suppliers, supplier_addresses"
+"customers, suppliers","customers, suppliers"
+"customers, customer_orders","customer_orders, customers"
+"customers, customer_orders","customer_orders, customers"
+"product_suppliers, products","product_suppliers, products"
+"customer_orders, products, order_items","order_items, customer_orders, products"
+staff_department_assignments,staff_department_assignments
+"customers, customer_orders, products, order_items","order_items, customer_orders, customers, products"
+staff_department_assignments,staff_department_assignments
+products,products
+products,products
+products,products
+"staff, staff_department_assignments","staff, staff_department_assignments"
+products,products
+"product_suppliers, products, suppliers","product_suppliers, suppliers, products"
+customers,customers
+products,products
+"customers, customer_orders","customer_orders, customers"
+"product_suppliers, order_items","product_suppliers, order_items"
+"addresses, suppliers, supplier_addresses","addresses, suppliers, supplier_addresses"
+products,products
+customer_orders,customer_orders
+"product_suppliers, products, suppliers","product_suppliers, suppliers, products"
+customer_orders,customer_orders
+customers,customers
+products,products
+products,products
+customers,customers
+"customers, customer_orders, order_items","order_items, customer_orders, customers"
+products,products
+"addresses, customer_addresses","customer_addresses, addresses"
+products,products
+product_suppliers,product_suppliers
+"customers, customer_orders, products, order_items","order_items, customer_orders, customers, products"
+"product_suppliers, order_items","product_suppliers, order_items"
+staff_department_assignments,staff_department_assignments
+"product_suppliers, products","product_suppliers, products"
+product_suppliers,product_suppliers
+"customers, customer_orders, order_items","order_items, customer_orders, customers"
+order_items,order_items
+staff_department_assignments,staff_department_assignments
+products,products
+customers,customers
+customer_orders,customer_orders
+products,None
+"product_suppliers, products","product_suppliers, products"
+customers,customers
+"staff, staff_department_assignments","staff, staff_department_assignments"
+"staff, staff_department_assignments","staff, staff_department_assignments"
+"customers, customer_orders","customer_orders, customers"
+products,products
+products,products
+customer_orders,customer_orders
+customers,customers
+customers,customers
+products,products
+dogs,dogs
+"treatments, treatment_types","treatments, treatment_types"
+"treatments, treatment_types, professionals","treatments, professionals, treatment_types"
+charges,charges
+"treatments, treatment_types","treatments, treatment_types"
+charges,charges
+dogs,None
+"treatments, treatment_types, professionals","treatments, professionals, treatment_types"
+dogs,dogs
+"treatments, dogs","treatments, dogs"
+professionals,professionals
+treatments,treatments
+"treatments, professionals","treatments, professionals"
+"treatments, professionals","treatments, professionals"
+dogs,dogs
+dogs,dogs
+treatments,treatments
+"treatments, dogs","treatments, dogs"
+treatments,treatments
+"treatments, professionals","treatments, professionals"
+dogs,dogs
+dogs,dogs
+"treatments, professionals","treatments, professionals"
+"treatments, professionals","treatments, professionals"
+treatments,treatments
+"treatments, dogs","treatments, dogs"
+"treatments, professionals","treatments, professionals"
+treatments,treatments
+charges,charges
+dogs,dogs
+professionals,professionals
+"treatments, dogs","treatments, dogs"
+treatments,treatments
+dogs,dogs
+"treatments, treatment_types","treatments, treatment_types"
+dogs,dogs
+dogs,dogs
+"treatments, treatment_types","treatments, treatment_types"
+"dogs, breeds","dogs, breeds"
+"treatments, professionals","treatments, professionals"
+professionals,professionals
+professionals,professionals
+professionals,professionals
+"treatments, dogs","treatments, dogs"
+charges,charges
+"treatments, professionals","treatments, professionals"
+"dogs, breeds","dogs, breeds"
+"treatments, dogs","treatments, dogs"
+"treatments, professionals","treatments, professionals"
+"treatments, professionals","treatments, professionals"
+dogs,dogs
+"treatments, professionals","treatments, professionals"
+"treatments, dogs","treatments, dogs"
+"treatments, professionals","treatments, professionals"
+party,party
+"county, election","election, county"
+election,election
+party,party
+"county, election","election, county"
+"county, election","election, county"
+party,party
+"party, election","election, party"
+county,county
+"party, election","election, party"
+county,county
+election,election
+county,county
+"county, election","election, county"
+election,election
+"party, election",election
+"county, election","election, county"
+"party, election","election, party"
+election,election
+county,county
+county,county
+"county, election","election, county"
+county,county
+"party, election","election, party"
+party,party
+party,party
+"party, election","election, party"
+election,election
+county,county
+"county, election","election, county"
+county,county
+election,election
+county,county
+county,county
+"county, election","election, county"
+"county, election","election, county"
+"party, election","election, party"
+"county, election","election, county"
+election,election
+"party, election","election, party"
+"party, election","election, party"
+county,county
+"party, election","election, party"
+party,party
+county,county
+party,party
+"party, election","election, party"
+"party, election","election, party"
+"party, election","election, party"
+"party, election","election, party"
+county,county
+party,party
+party,party
+county,county
+county,county
+election,election
+"party, election","election, party"
+"party, election","election, party"
+county,county
+"county, election","election, county"
+county,county
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+representative,representative
+"trust, useracct","trust, useracct"
+item,item
+item,item
+useracct,user_profiles
+"trust, useracct","trust, useracct"
+"trust, useracct","trust, useracct"
+item,item
+farm,farm
+farm,farm
+farm,farm
+farm,farm
+farm,farm
+farm,farm
+farm,farm
+farm,farm
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airlines,airlines
+airport,airport
+flight,flight
+"flight, airport","airport, flight"
+flight,flight
+airport,airport
+airport,airport
+"flight, operate_company","operate_company, flight"
+"flight, operate_company","operate_company, flight"
+flight,flight
+flight,flight
+"flight, operate_company, airport","operate_company, airport, flight"
+"flight, airport","airport, flight"
+airport,airport
+operate_company,operate_company
+"flight, airport","airport, flight"
+airport,airport
+"flight, operate_company","operate_company, flight"
+"results, races","results, races"
+"races, circuits","races, circuits"
+pitstops,None
+races,races
+races,None
+"races, circuits","races, circuits"
+"races, circuits","races, circuits"
+"results, races","results, races"
+races,races
+circuits,circuits
+"results, races","results, races"
+constructorstandings,constructorstandings
+circuits,circuits
+constructorstandings,constructorstandings
+races,None
+"results, races","results, races"
+"results, races",results
+"results, races","results, races"
+circuits,circuits
+races,None
+pitstops,None
+"results, races","results, races"
+pitstops,pit_stops
+"results, races","results, races"
+"results, races","results, races"
+circuits,circuits
+races,races
+races,races
+"results, races","results, races"
+"races, circuits","races, circuits"
+"results, races","results, races"
+races,None
+"results, races","results, races"
+races,races
+races,races
+races,None
+river,river
+highlow,highlow
+lake,lake
+river,river
+river,river
+river,river
+"river, highlow","highlow, river"
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+lake,lake
+river,river
+river,river
+river,river
+lake,lake
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+"river, highlow","highlow, river"
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+"river, highlow","highlow, river"
+river,river
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+"river, highlow","highlow, river"
+river,river
+highlow,highlow
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+lake,lake
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+highlow,highlow
+lake,lake
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+highlow,highlow
+"river, highlow","highlow, river"
+highlow,highlow
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+"river, highlow","highlow, river"
+highlow,highlow
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+river,river
+highlow,highlow
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+river,river
+highlow,highlow
+highlow,highlow
+"medication, prescribes","prescribes, medication"
+procedures,procedures
+room,None
+on_call,on_call
+procedures,procedures
+stay,stay
+on_call,on_call
+stay,stay
+procedures,procedures
+procedures,procedures
+stay,stay
+procedures,procedures
+room,room
+"medication, prescribes","prescribes, medication"
+medication,medication
+procedures,procedures
+stay,stay
+room,None
+"inst, authorship, papers","authorship, inst, papers"
+"inst, authorship, papers","authorship, inst, papers"
+"authorship, papers, authors","authorship, papers, authors"
+papers,papers
+"inst, authorship, papers","authorship, inst, papers"
+"authorship, papers, authors","authorship, papers, authors"
+authors,authors
+authors,authors
+papers,None
+"authorship, papers, authors","authorship, papers, authors"
+inst,inst
+"inst, authorship, authors","authorship, inst, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, papers","authorship, inst, papers"
+"inst, authorship, papers","authorship, inst, papers"
+authors,authors
+"authorship, papers, authors","authorship, papers, authors"
+authors,authors
+"inst, authorship, papers, authors","authorship, institutions, papers, authors"
+"inst, authorship, papers",None
+authors,authors
+"inst, authorship, authors",None
+authors,authors
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, authors","authorship, inst, authors"
+"authorship, papers, authors","authorship, papers, authors"
+papers,None
+authors,authors
+"inst, authorship, authors","authorship, inst, authors"
+papers,papers
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, papers","authorship, inst, papers"
+"inst, authorship, papers","authorship, inst, papers"
+"authorship, papers, authors","authorship, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, authors","authorship, inst, authors"
+"inst, authorship, papers, authors","authorship, institutions, papers, authors"
+authors,authors
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, papers, authors","authorship, inst, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, authors","authorship, inst, authors"
+"authorship, papers","authorship, papers"
+authors,authors
+"authorship, papers, authors","authorship, papers, authors"
+"authorship, papers, authors","authorship, papers, authors"
+authors,authors
+authors,authors
+"inst, authorship, authors","authorship, inst, authors"
+"authorship, papers, authors","authorship, papers, authors"
+papers,papers
+"authorship, papers, authors","authorship, papers, authors"
+"inst, authorship, papers","authorship, inst, papers"
+"inst, authorship, papers, authors","authorship, inst, papers, authors"
+inst,inst
+"inst, authorship, papers","authorship, institutions, papers"
+movie,movie
+movie,movie
+movie,movie
+actor,actor
+actor,actor
+movie,movie
+actor,actor
+actor,actor
+movie,movie
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+movie,movie
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+movie,None
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+actor,actor
+rooms,rooms
+reservations,reservations
+reservations,reservations
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+reservations,reservations
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,rooms
+reservations,reservations
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+reservations,reservations
+rooms,rooms
+rooms,rooms
+rooms,None
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+"rooms, reservations","rooms, reservations"
+reservations,reservations
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+reservations,reservations
+rooms,None
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+rooms,rooms
+rooms,rooms
+rooms,rooms
+rooms,None
+rooms,rooms
+rooms,rooms
+"rooms, reservations","rooms, reservations"
+"rooms, reservations","rooms, reservations"
+"customer_master_index, cmi_cross_references","customer_master_index, cmi_cross_references"
+rent_arrears,rent_arrears
+"cmi_cross_references, business_rates","customer_master_index, cmi_cross_references"
+"customer_master_index, cmi_cross_references","customer_master_index, cmi_cross_references"
+cmi_cross_references,cmi_cross_references
+"cmi_cross_references, council_tax",cmi_cross_references
+"cmi_cross_references, parking_fines","parking_fines, taxes, cmi_cross_references"
+"benefits_overpayments, cmi_cross_references","benifits, benefits_overpayments, cmi_cross_references"
+parking_fines,parking_fines
+cmi_cross_references,cmi_cross_references
+"customer_master_index, cmi_cross_references, rent_arrears","parking_fines, customer_master_index, cmi_cross_references"
+"cmi_cross_references, parking_fines","parking_fines, cmi_cross_references"
+customer_master_index,customer_master_index
+technician,technician
+technician,technician
+technician,technician
+technician,technician
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+technician,technician
+technician,technician
+"technician, repair_assignment","repair_assignment, technician"
+technician,technician
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+technician,technician
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+technician,technician
+technician,technician
+technician,technician
+technician,technician
+"technician, repair_assignment","repair_assignment, technician"
+technician,technician
+technician,technician
+technician,technician
+technician,technician
+"technician, repair_assignment","repair_assignment, technician"
+technician,technician
+technician,technician
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+"technician, repair_assignment","repair_assignment, technician"
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,None
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+furniture,furniture
+"furniture_manufacte, manufacturer","manufacturer, furniture_manufacte"
+manufacturer,manufacturer
+"furniture_manufacte, furniture","furniture, furniture_manufacte"
+furniture,furniture
+furniture,furniture
+furniture,furniture
+"furniture_manufacte, furniture","furniture, furniture_manufacte"
+manufacturer,manufacturer
+"furniture_manufacte, furniture, manufacturer","manufacturer, furniture, furniture_manufacte"
+furniture,furniture
+manufacturer,manufacturer
+manufacturer,manufacturer
+"furniture_manufacte, furniture","furniture, furniture_manufacte"
+medicine,medicine
+enzyme,enzyme
+enzyme,enzyme
+medicine,medicine
+medicine,medicine
+enzyme,enzyme
+enzyme,enzyme
+medicine,medicine
+enzyme,enzyme
+medicine,medicine
+medicine,medicine
+enzyme,enzyme
+medicine,medicine
+enzyme,enzyme
+enzyme,enzyme
+enzyme,enzyme
+medicine,medicine
+enzyme,enzyme
+enzyme,enzyme
+visit,visit
+music_festival,music_festival
+artist,artist
+artist,artist
+music_festival,music_festival
+music_festival,music_festival
+artist,artist
+music_festival,music_festival
+music_festival,music_festival
+artist,artist
+music_festival,music_festival
+artist,artist
+artist,artist
+artist,artist
+artist,artist
+music_festival,music_festival
+artist,artist
+music_festival,music_festival
+artist,artist
+artist,artist
+music_festival,music_festival
+music_festival,music_festival
+artist,artist
+artist,artist
+music_festival,music_festival
+music_festival,music_festival
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+musical,musical
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+likes,likes
+highschooler,highschooler
+"likes, highschooler","highschooler, likes"
+"likes, highschooler","highschooler, likes"
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+likes,likes
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+"likes, highschooler","highschooler, likes"
+"likes, highschooler","highschooler, likes"
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+"likes, highschooler","highschooler, likes"
+highschooler,highschooler
+highschooler,highschooler
+highschooler,highschooler
+"likes, highschooler","highschooler, likes"
+"likes, highschooler","highschooler, likes"
+personfriend,personfriend
+personfriend,personfriend
+personfriend,personfriend
+personfriend,personfriend
+personfriend,personfriend
+personfriend,personfriend
+perpetrator,perpetrator
+perpetrator,perpetrator
+"perpetrator, people",perpetrator
+perpetrator,perpetrator
+"perpetrator, people","people, perpetrator"
+"perpetrator, people","people, perpetrator"
+perpetrator,perpetrator
+"perpetrator, people","people, perpetrator"
+perpetrator,perpetrator
+perpetrator,perpetrator
+perpetrator,perpetrator
+perpetrator,perpetrator
+perpetrator,perpetrator
+perpetrator,perpetrator
+"perpetrator, people",perpetrator
+"perpetrator, people","country, perpetrator"
+"perpetrator, people","people, perpetrator"
+perpetrator,perpetrator
+chip_model,chip_model
+chip_model,chip_model
+chip_model,chip_model
+chip_model,chip_model
+chip_model,chip_model
+chip_model,chip_model
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+"catalog_contents, catalog_contents_additional_attributes",catalog_contents
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+"catalog_contents, catalog_contents_additional_attributes","catalog_contents_additional_attributes, catalog_contents"
+catalog_contents,catalog_contents
+catalog_contents,None
+catalog_contents,catalog_contents
+catalog_contents,catalog_contents
+attribute_definitions,attribute_definitions
+catalog_contents,catalog_contents
+catalog_contents,products
+catalog_contents,catalog_contents
+attribute_definitions,attribute_definitions
+catalog_contents,"catalog_contents_additional_attributes, catalog_contents"
+catalog_contents,None
+catalog_contents,catalog_contents
+attribute_definitions,attribute_definitions
+"catalog_contents, catalog_contents_additional_attributes",catalog_contents
+"catalog_contents, catalog_contents_additional_attributes","catalog_contents_additional_attributes, catalog_contents"
+catalog_contents,None
+"attribute_definitions, catalog_contents_additional_attributes","attribute_definitions, catalog_contents_additional_attributes"
+broadcast,broadcast
+broadcast,broadcast
+broadcast,broadcast
+broadcast,broadcast
+institution,institution
+"protein, institution","institution, protein"
+institution,None
+"building, institution",institution
+"protein, institution","institution, protein"
+building,None
+"building, institution",None
+building,building
+institution,institution
+"protein, institution","institution, protein"
+building,None
+"protein, institution","institution, protein"
+building,None
+institution,None
+"building, institution","building, institution"
+"institution, protein, building","building, institution, protein"
+building,None
+institution,institution
+"track, race","race, track"
+race,race
+"track, race","race, track"
+"track, race","race, track"
+"track, race","race, track"
+race,race
+"track, race","race, track"
+track,track
+track,track
+track,track
+"track, race","race, track"
+track,track
+track,track
+race,race
+race,None
+"track, race","race, track"
+track,track
+track,track
+track,track
+race,race
+"track, race","race, track"
+"track, race","race, track"
+race,race
+"track, race","race, track"
+race,race
+track,track
+"track, race","race, track"
+track,track
+track,track
+track,track
+"track, race","race, track"
+race,race
+track,track
+track,track
+track,track
+track,track
+race,race
+railway,railway
+railway,railway
+railway,railway
+railway,railway
+railway,railway
+railway,railway
+railway,railway
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","geographic, restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"geographic, restaurant","geographic, restaurant"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant","geographic, restaurant"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant","geographic, restaurant"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant","geographic, restaurant"
+"restaurant, location","restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant, location","geographic, restaurant, location"
+"restaurant, location","restaurant, location"
+"geographic, restaurant","geographic, restaurant"
+venue,venue
+"school_bus, school",school_bus
+school,school
+school_bus,school_bus
+"school_bus, school","school_bus, school"
+projects,projects
+projects,None
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+projects,projects
+captain,captain
+captain,captain
+ship,ship
+ship,ship
+"captain, ship","captain, ship"
+captain,captain
+ship,ship
+captain,captain
+ship,ship
+captain,captain
+ship,ship
+ship,ship
+"captain, ship","captain, ship"
+"captain, ship","captain, ship"
+"captain, ship","captain, ship"
+captain,captain
+"captain, ship","captain, ship"
+ship,ship
+captain,captain
+captain,captain
+captain,captain
+ship,ship
+captain,captain
+captain,captain
+"captain, ship","captain, ship"
+ship,ship
+"captain, ship","captain, ship"
+ship,ship
+captain,captain
+ship,ship
+captain,captain
+captain,captain
+"captain, ship","captain, ship"
+captain,captain
+"captain, ship","captain, ship"
+captain,captain
+captain,captain
+captain,captain
+captain,captain
+ship,ship
+captain,captain
+ship,ship
+captain,captain
+club,club
+club,club
+club,club
+club,club
+club,club
+club,club
+club,club
+club,club
+"station, weekly_weather","station, weekly_weather"
+"route, station","route, station"
+station,station
+weekly_weather,weekly_weather
+station,station
+"station, weekly_weather","station, weekly_weather"
+"station, weekly_weather","station, weekly_weather"
+weekly_weather,weekly_weather
+region,region
+"region, affected_region","region, affected_region"
+affected_region,affected_region
+"region, affected_region","region, affected_region"
+region,region
+region,region
+region,region
+"region, affected_region","region, affected_region"
+"region, affected_region","region, affected_region"
+"region, affected_region","region, affected_region"
+region,region
+affected_region,"region, affected_region"
+region,region
+region,region
+list,None
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+list,list
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+stadium,stadium
+investors,investors
+"transactions, sales","transactions, sales"
+transactions,transactions
+"transactions, purchases","transactions, purchases"
+"sales, purchases","purchases, sales"
+transactions,transactions
+transactions,transactions
+"transactions, transactions_lots",transactions
+"transactions, investors","transactions, investors"
+"transactions, transactions_lots","transactions, transactions_lots"
+transactions,transactions
+transactions,transactions
+"transactions, investors","transactions, investors"
+transactions,transactions
+transactions,transactions
+transactions,transactions
+investors,investors
+"transactions, investors","transactions, investors"
+transactions,transactions
+transactions,transactions
+transactions,transactions
+transactions,transactions
+transactions,transactions
+"transactions, investors","transactions, investors"
+transactions,transactions
+transactions,transactions
+transactions,transactions
+transactions,transactions
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,None
+user_profiles,user_profiles
+user_profiles,user_profiles
+user_profiles,user_profiles
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,university
+university,school
+university,university
+university,university
+university,university
+contestants,contestants
+votes,votes
+votes,votes
+"votes, contestants","votes, contestants"
+contestants,contestants
+contestants,contestants
+"votes, contestants","votes, contestants"
+votes,votes
+"votes, contestants","votes, contestants"
+"votes, contestants","votes, contestants"
+votes,votes
+"wine, grapes","wine, grapes"
+"wine, grapes","wine, grapes"
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+appellations,None
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+"wine, grapes","wine, grapes"
+wine,wine
+appellations,appellations
+"wine, appellations","wine, appellations"
+wine,wine
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, grapes","wine, grapes"
+"wine, appellations","wine, appellations"
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+wine,wine
+wine,wine
+wine,wine
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+"wine, grapes","wine, grapes"
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+wine,wine
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, grapes","wine, grapes"
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+"wine, appellations","wine, appellations"
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+appellations,appellations
+wine,wine
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+"wine, appellations","wine, appellations"
+wine,wine
+appellations,appellations
+workshop,workshop
+workshop,workshop
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+countrylanguage,countrylanguage
+elimination,elimination
+"wrestler, elimination","wrestler, elimination"
+elimination,elimination
+wrestler,wrestler
+wrestler,wrestler
+"wrestler, elimination","wrestler, elimination"
+"wrestler, elimination","wrestler, elimination"
+elimination,elimination
+wrestler,wrestler
+wrestler,wrestler
+wrestler,wrestler
+"wrestler, elimination","wrestler, elimination"
+wrestler,wrestler
+"wrestler, elimination","wrestler, elimination"
+wrestler,wrestler
+"wrestler, elimination","wrestler, elimination"
+elimination,elimination
+elimination,elimination
+wrestler,wrestler
+elimination,elimination
+elimination,elimination
+elimination,elimination
+"wrestler, elimination","wrestler, elimination"
+elimination,elimination
+elimination,elimination
+wrestler,wrestler
+wrestler,wrestler
+wrestler,wrestler
+"wrestler, elimination","wrestler, elimination"
+"wrestler, elimination","wrestler, elimination"
+elimination,elimination
+wrestler,wrestler
+wrestler,wrestler
+wrestler,wrestler
+wrestler,wrestler
+wrestler,wrestler
+rankings,rankings
+players,players
+"players, rankings","players, rankings"
+players,players
+"players, rankings","players, rankings"
+players,players
+players,players
+players,players
+"players, rankings","players, rankings"
+"players, rankings","players, rankings"
+players,players
+"players, rankings","players, rankings"
+players,players
+"players, rankings","players, rankings"
+players,players
+players,players
+players,players
+players,players
+players,players
+players,players
+rankings,rankings
+players,players
+players,players
+players,players
+players,players
+business,None
+tip,"tip, business"
+business,business
+business,None
+business,business
+"business, tip","tip, business"
+business,business
+"business, neighbourhood",business
+business,business
+"business, tip","tip, business"
+business,business
+business,business
+"business, neighbourhood","neighbourhood, business"
+business,None
+"business, tip","tip, business"
+"business, tip","tip, business"
+"business, neighbourhood","neighbourhood, business"
+business,business

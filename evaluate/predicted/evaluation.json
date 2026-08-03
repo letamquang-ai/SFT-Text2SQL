@@ -1,0 +1,2386 @@
+[
+  {
+    "idx": 0,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\" AND t2.year  >  2000;",
+    "pred": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\" AND t2.year > 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 1,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT YEAR FROM publication WHERE title  =  \"Making database systems usable\";",
+    "pred": "SELECT YEAR FROM publication WHERE title = \"Making database systems usable\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 2,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did  =  t2.did JOIN keyword AS t1 ON t1.kid  =  t2.kid WHERE t3.name  =  \"Databases\";",
+    "pred": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = \"Databases\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 3,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1;",
+    "pred": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 4,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\";",
+    "pred": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 5,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\" AND t2.year  >  2000;",
+    "pred": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\" AND t2.year > 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 6,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT YEAR FROM publication WHERE title  =  \"Making database systems usable\";",
+    "pred": "SELECT YEAR FROM publication WHERE title = \"Making database systems usable\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 7,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did  =  t2.did JOIN keyword AS t1 ON t1.kid  =  t2.kid WHERE t3.name  =  \"Databases\";",
+    "pred": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = \"Databases\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 8,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1;",
+    "pred": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 9,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\";",
+    "pred": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 10,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT title FROM publication WHERE YEAR  >  2000;",
+    "pred": "SELECT * FROM organization WHERE continent > 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 11,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid  =  t1.kid JOIN publication AS t4 ON t4.pid  =  t2.pid JOIN journal AS t3 ON t4.jid  =  t3.jid WHERE t3.name  =  \"PVLDB\" AND t1.keyword  =  \"Keyword search\";",
+    "pred": "SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid = t1.kid JOIN publication AS t4 ON t4.pid = t2.pid JOIN journal AS t3 ON t4.jid = t3.jid WHERE t3.name = \"PVLDB\" AND t1.keyword = \"Keyword search\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 12,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT T1.booking_start_date ,  T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T2.bedroom_count  >  2",
+    "pred": "SELECT T1.booking_start_date , T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T2.bedroom_count > 2",
+    "exec_result": 1
+  },
+  {
+    "idx": 13,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  \"Provisional\"",
+    "pred": "SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = \"Provisional\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 14,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT min(bathroom_count) ,  max(bathroom_count) FROM Apartments",
+    "pred": "SELECT min(bathroom_count) , max(bathroom_count) FROM Apartments",
+    "exec_result": 1
+  },
+  {
+    "idx": 15,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT apt_type_code ,  max(room_count) ,  min(room_count) FROM Apartments GROUP BY apt_type_code",
+    "pred": "SELECT apt_type_code , max(room_count) , min(room_count) FROM Apartments GROUP BY apt_type_code",
+    "exec_result": 1
+  },
+  {
+    "idx": 16,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT DISTINCT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  \"Confirmed\"",
+    "pred": "SELECT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = \"Confirmed\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 17,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT sum(duration) ,  max(duration) FROM trip WHERE bike_id  =  636",
+    "pred": "SELECT sum(duration) , max(duration) FROM trip WHERE bike_id = 636",
+    "exec_result": 1
+  },
+  {
+    "idx": 18,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT cloud_cover FROM weather WHERE zip_code  =  94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3",
+    "pred": "SELECT cloud_cover FROM weather WHERE zip_code = 94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3",
+    "exec_result": 1
+  },
+  {
+    "idx": 19,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code  =  T2.zip_code GROUP BY T2.zip_code HAVING avg(T2.mean_temperature_f)  >  60",
+    "pred": "SELECT DISTINCT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code = T2.zip_code WHERE avg(mean_temperature_f) > 60",
+    "exec_result": 0
+  },
+  {
+    "idx": 20,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT id FROM trip ORDER BY duration LIMIT 1",
+    "pred": "SELECT id FROM trip ORDER BY duration LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 21,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT DISTINCT start_station_name FROM trip WHERE duration  <  100",
+    "pred": "SELECT DISTINCT start_station_name FROM trip WHERE duration < 100",
+    "exec_result": 1
+  },
+  {
+    "idx": 22,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT date ,  zip_code FROM weather WHERE max_temperature_f  >=  80",
+    "pred": "SELECT zip , max_temperature , date FROM daily WHERE max_temperature >= 80",
+    "exec_result": 0
+  },
+  {
+    "idx": 23,
+    "db_id": "browser_web",
+    "question": "",
+    "gold": "SELECT name ,  operating_system FROM web_client_accelerator WHERE CONNECTION != 'Broadband'",
+    "pred": "SELECT name , operating_system FROM web_client_accelerator WHERE connection != 'Broadband'",
+    "exec_result": 1
+  },
+  {
+    "idx": 24,
+    "db_id": "browser_web",
+    "question": "",
+    "gold": "SELECT count(*) FROM web_client_accelerator WHERE id NOT IN ( SELECT accelerator_id FROM accelerator_compatible_browser );",
+    "pred": "SELECT count(*) FROM web_client_accelerator WHERE id NOT IN (SELECT accelerator_id FROM accelerator_compatible_browser)",
+    "exec_result": 1
+  },
+  {
+    "idx": 25,
+    "db_id": "cinema",
+    "question": "",
+    "gold": "SELECT name ,  LOCATION FROM cinema WHERE capacity  >  (SELECT avg(capacity) FROM cinema)",
+    "pred": "SELECT name , LOCATION FROM cinema WHERE capacity > (SELECT avg(capacity) FROM cinema)",
+    "exec_result": 1
+  },
+  {
+    "idx": 26,
+    "db_id": "cinema",
+    "question": "",
+    "gold": "SELECT LOCATION ,  count(*) FROM cinema GROUP BY LOCATION",
+    "pred": "SELECT LOCATION , COUNT(*) FROM cinema GROUP BY LOCATION",
+    "exec_result": 1
+  },
+  {
+    "idx": 27,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",
+    "pred": "SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)",
+    "exec_result": 1
+  },
+  {
+    "idx": 28,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department ORDER BY budget DESC LIMIT 1",
+    "pred": "SELECT T1.department_name , T2.building FROM departments AS T1 JOIN department_stores AS T2 ON T1.dept_store_id = T2.dept_store_id ORDER BY T1.budget DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 29,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT count(*) FROM classroom WHERE building != 'Lamberton'",
+    "pred": "SELECT count(*) FROM classroom WHERE building != 'Lamberton'",
+    "exec_result": 1
+  },
+  {
+    "idx": 30,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT name FROM instructor WHERE dept_name  =  'Comp. Sci.'  AND salary  >  80000",
+    "pred": "SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.' AND salary > 80000",
+    "exec_result": 1
+  },
+  {
+    "idx": 31,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name FROM instructor WHERE name LIKE '%Soisalon%'",
+    "pred": "SELECT dept_name FROM instructor WHERE name = 'Soisalon-Sorofa'",
+    "exec_result": 0
+  },
+  {
+    "idx": 32,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT avg(T1.salary) ,  count(*) FROM instructor AS T1 JOIN department AS T2 ON T1.dept_name  =  T2.dept_name ORDER BY T2.budget DESC LIMIT 1",
+    "pred": "SELECT count(*) , avg(salary) FROM instructor WHERE dept_name = (SELECT dept_name FROM department ORDER BY budget DESC LIMIT 1)",
+    "exec_result": 0
+  },
+  {
+    "idx": 33,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT T2.name ,  T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id  =  T2.id JOIN student AS T3 ON T1.s_id  =  T3.id WHERE T3.dept_name  =  'Math'",
+    "pred": "SELECT T2.name , T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id = T2.id JOIN student AS T3 ON T1.s_id = T3.id WHERE T3.dept_name = 'Math'",
+    "exec_result": 1
+  },
+  {
+    "idx": 34,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",
+    "pred": "SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)",
+    "exec_result": 1
+  },
+  {
+    "idx": 35,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT max(capacity) ,  avg(capacity) ,  building FROM classroom GROUP BY building",
+    "pred": "SELECT max(capacity) , avg(capacity) FROM building GROUP BY buildingId",
+    "exec_result": 0
+  },
+  {
+    "idx": 36,
+    "db_id": "concert_singer",
+    "question": "",
+    "gold": "SELECT avg(age) ,  min(age) ,  max(age) FROM singer WHERE country  =  'France'",
+    "pred": "SELECT avg(age) , min(age) , max(age) FROM singer WHERE country = 'France'",
+    "exec_result": 1
+  },
+  {
+    "idx": 37,
+    "db_id": "concert_singer",
+    "question": "",
+    "gold": "SELECT country ,  count(*) FROM singer GROUP BY country",
+    "pred": "SELECT count(*) , country FROM singer GROUP BY country",
+    "exec_result": 1
+  },
+  {
+    "idx": 38,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE YEAR  <  1800",
+    "pred": "SELECT campus FROM campuses WHERE YEAR < 1800",
+    "exec_result": 1
+  },
+  {
+    "idx": 39,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM csu_fees WHERE campusfee  >  (SELECT avg(campusfee) FROM csu_fees)",
+    "pred": "SELECT count(*) FROM csu_fees WHERE campusfee > (SELECT avg(campusfee) FROM csu_fees)",
+    "exec_result": 1
+  },
+  {
+    "idx": 40,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM degrees GROUP BY campus ORDER BY sum(degrees) DESC LIMIT 1",
+    "pred": "SELECT T1.campus FROM campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus GROUP BY T1.campus ORDER BY sum(T2.degrees) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 41,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus  =  t2.id WHERE t2.campus  =  \"San Francisco State University\" AND t1.year  =  2000",
+    "pred": "SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus = t2.id WHERE t2.campus = \"San Francisco State University\" AND t1.year = 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 42,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT T1.campus FROM campuses AS t1 JOIN faculty AS t2 ON t1.id  =  t2.campus WHERE t2.faculty  >=  600 AND t2.faculty  <=  1000 AND T1.year  =  2004",
+    "pred": "SELECT campus FROM campuses WHERE faculty BETWEEN 600 AND 1000 AND YEAR = 2004",
+    "exec_result": 0
+  },
+  {
+    "idx": 43,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE YEAR  =  1958",
+    "pred": "SELECT campus FROM campuses WHERE YEAR = 1958",
+    "exec_result": 1
+  },
+  {
+    "idx": 44,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE county  =  \"Los Angeles\"",
+    "pred": "SELECT campus FROM campuses WHERE county = \"Los Angeles\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 45,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT date_valid_from ,  date_valid_to FROM Customers_cards WHERE card_number  =  \"4560596484842\"",
+    "pred": "SELECT date_valid_from , date_valid_to FROM Customers_cards WHERE card_number = 4560596484842",
+    "exec_result": 1
+  },
+  {
+    "idx": 46,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT customer_id ,  count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT customer_id , count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 47,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT count(DISTINCT card_type_code) FROM Customers_Cards",
+    "pred": "SELECT count(DISTINCT card_type_code) FROM Customers_Cards",
+    "exec_result": 1
+  },
+  {
+    "idx": 48,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_id ,  T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Department Manager\"",
+    "pred": "SELECT T1.staff_id , T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Department Manager\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 49,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT product_id ,  product_type_code FROM products ORDER BY product_price LIMIT 1",
+    "pred": "SELECT product_id , product_type_code FROM products ORDER BY product_price LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 50,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Sales Person\" EXCEPT SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Clerical Staff\"",
+    "pred": "SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Sales Person\" EXCEPT SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Clerical Staff\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 51,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name ,  T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1",
+    "pred": "SELECT T1.staff_name , T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 52,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT max(product_price) ,  min(product_price) ,  product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code",
+    "pred": "SELECT max(product_price) , min(product_price) , product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code",
+    "exec_result": 1
+  },
+  {
+    "idx": 53,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT avg(total_amount_purchased) ,  avg(total_value_purchased) FROM Product_Suppliers WHERE supplier_id  =  (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)",
+    "pred": "SELECT avg(total_amount_purchased) , avg(total_1_purchased) FROM Product_Suppliers WHERE supplier_id = (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)",
+    "exec_result": 0
+  },
+  {
+    "idx": 54,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT count(DISTINCT product_type_code) FROM products",
+    "pred": "SELECT count(DISTINCT product_type_code) FROM products",
+    "exec_result": 1
+  },
+  {
+    "idx": 55,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*)  >  1",
+    "pred": "SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*) > 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 56,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT T1.date_of_treatment ,  T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id  =  T2.professional_id",
+    "pred": "SELECT T1.date_of_treatment , T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id",
+    "exec_result": 1
+  },
+  {
+    "idx": 57,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT DISTINCT T1.date_arrived ,  T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id",
+    "pred": "SELECT DISTINCT T1.date_arrived , T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.date_departed IS NOT NULL",
+    "exec_result": 1
+  },
+  {
+    "idx": 58,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT email_address ,  cell_number ,  home_phone FROM professionals",
+    "pred": "SELECT email_address , cell_number , home_phone FROM professionals",
+    "exec_result": 1
+  },
+  {
+    "idx": 59,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "select name from dogs where dog_id not in ( select dog_id from treatments group by dog_id having sum(cost_of_treatment)  >  1000 )",
+    "pred": "SELECT DISTINCT T1.name FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id GROUP BY T1.dog_id HAVING sum(T2.cost_of_treatment) <= 1000",
+    "exec_result": 0
+  },
+  {
+    "idx": 60,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )",
+    "pred": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )",
+    "exec_result": 1
+  },
+  {
+    "idx": 61,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT T1.name ,  T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id WHERE T1.breed_code  =  ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+    "pred": "SELECT T1.name , T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.breed_code = ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+    "exec_result": 1
+  },
+  {
+    "idx": 62,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Comptroller ,  COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1",
+    "pred": "SELECT Comptroller , COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 63,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Lieutenant_Governor ,  Comptroller FROM party WHERE Party  =  \"Democratic\"",
+    "pred": "SELECT Lieutenant_Governor , Comptroller FROM party WHERE Party = \"Democratic\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 64,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT T2.Delegate ,  T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id  =  T2.District",
+    "pred": "SELECT T2.Delegate , T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = T2.District",
+    "exec_result": 1
+  },
+  {
+    "idx": 65,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)",
+    "pred": "SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)",
+    "exec_result": 1
+  },
+  {
+    "idx": 66,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Party FROM party GROUP BY Party HAVING COUNT(*)  >=  2",
+    "pred": "SELECT Party FROM party GROUP BY Party HAVING COUNT(*) >= 2",
+    "exec_result": 1
+  },
+  {
+    "idx": 67,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT avg(Population) FROM county",
+    "pred": "SELECT avg(Population) FROM county",
+    "exec_result": 1
+  },
+  {
+    "idx": 68,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT T2.Party ,  COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party  =  T2.Party_ID GROUP BY T1.Party",
+    "pred": "SELECT T2.Party , COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party = T2.Party_ID GROUP BY T1.Party",
+    "exec_result": 1
+  },
+  {
+    "idx": 69,
+    "db_id": "flight_company",
+    "question": "",
+    "gold": "SELECT T1.name ,  T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id  =  T2.company_id",
+    "pred": "SELECT T1.name , T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id = T2.company_id",
+    "exec_result": 1
+  },
+  {
+    "idx": 70,
+    "db_id": "flight_company",
+    "question": "",
+    "gold": "SELECT TYPE ,  count(*) FROM operate_company GROUP BY TYPE ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT name , count(*) FROM organization GROUP BY name ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 71,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT DISTINCT driverid ,  STOP FROM pitstops WHERE duration  <  (SELECT max(duration) FROM pitstops WHERE raceid  =  841)",
+    "pred": "SELECT driverid , STOP FROM pitstops WHERE duration < (SELECT min(duration) FROM pitstops WHERE raceid = 841)",
+    "exec_result": 1
+  },
+  {
+    "idx": 72,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011",
+    "pred": "SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011",
+    "exec_result": 1
+  },
+  {
+    "idx": 73,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT name FROM races WHERE YEAR = 2017",
+    "pred": "SELECT name FROM races WHERE YEAR = 2017",
+    "exec_result": 1
+  },
+  {
+    "idx": 74,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT DISTINCT name FROM races ORDER BY name DESC",
+    "pred": "SELECT name FROM races ORDER BY name DESC",
+    "exec_result": 1
+  },
+  {
+    "idx": 75,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT MAX ( highest_elevation ) FROM highlow;",
+    "pred": "SELECT MAX ( highest_elevation ) FROM highlow",
+    "exec_result": 1
+  },
+  {
+    "idx": 76,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 77,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river WHERE traverse  =  \"texas\" ) AND traverse  =  \"texas\";",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river WHERE traverse = \"texas\" ) AND traverse = \"texas\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 78,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 79,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 80,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation  =  ( SELECT MIN ( lowest_elevation ) FROM highlow ) );",
+    "pred": "SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation = ( SELECT MIN ( lowest_elevation ) FROM highlow ) )",
+    "exec_result": 1
+  },
+  {
+    "idx": 81,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );",
+    "pred": "SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )",
+    "exec_result": 1
+  },
+  {
+    "idx": 82,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 83,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 84,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 85,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT LENGTH FROM river WHERE river_name  =  \"rio grande\";",
+    "pred": "SELECT LENGTH FROM river WHERE river_name = \"rio grande\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 86,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 87,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MIN ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MIN ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 88,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT LENGTH FROM river WHERE river_name  =  \"rio grande\";",
+    "pred": "SELECT LENGTH FROM river WHERE river_name = \"rio grande\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 89,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1;",
+    "pred": "SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 90,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT traverse FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 91,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );",
+    "pred": "SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )",
+    "exec_result": 1
+  },
+  {
+    "idx": 92,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 93,
+    "db_id": "hospital_1",
+    "question": "",
+    "gold": "SELECT DISTINCT blockcode FROM room WHERE unavailable  =  0",
+    "pred": "SELECT DISTINCT blockcode FROM room WHERE unavailable = 0",
+    "exec_result": 1
+  },
+  {
+    "idx": 94,
+    "db_id": "hospital_1",
+    "question": "",
+    "gold": "SELECT DISTINCT name FROM medication ORDER BY name",
+    "pred": "SELECT DISTINCT name FROM medication ORDER BY name",
+    "exec_result": 1
+  },
+  {
+    "idx": 95,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN papers AS t3 ON t2.paperid  =  t3.paperid WHERE  t1.fname  =  \"Jeremy\" AND t1.lname  =  \"Gibbons\"",
+    "pred": "SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN papers AS t3 ON t2.paperid = t3.paperid WHERE t1.fname = \"Jeremy\" AND t1.lname = \"Gibbons\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 96,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT DISTINCT t1.fname ,  t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  \"Google\"",
+    "pred": "SELECT DISTINCT t1.fname , t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = \"Google\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 97,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid  =  t2.paperid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  \"Indiana University\"",
+    "pred": "SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = \"Indiana University\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 98,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT fname FROM authors ORDER BY fname",
+    "pred": "SELECT fname FROM authors ORDER BY fname",
+    "exec_result": 1
+  },
+  {
+    "idx": 99,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t2.title FROM authorship AS t1 JOIN papers AS t2 ON t1.paperid  =  t2.paperid WHERE t1.authorder  =  (SELECT max(authorder) FROM authorship)",
+    "pred": "SELECT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid GROUP BY t2.paperid ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 100,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM papers",
+    "pred": "SELECT count(*) FROM organization",
+    "exec_result": 0
+  },
+  {
+    "idx": 101,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t1.country FROM inst AS t1 JOIN authorship AS t2 ON t1.instid  =  t2.instid JOIN papers AS t3 ON t2.paperid  =  t3.paperid GROUP BY t1.country ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT country FROM inst GROUP BY country ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 102,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT nationality FROM actor WHERE name  =  \"Christoph Waltz\";",
+    "pred": "SELECT nationality FROM actor WHERE name = \"Christoph Waltz\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 103,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT name FROM actor WHERE nationality  =  \"Afghanistan\";",
+    "pred": "SELECT name FROM actor WHERE nationality = \"Afghanistan\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 104,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT name FROM actor WHERE birth_year  >  1980 AND nationality  =  \"Italy\";",
+    "pred": "SELECT name FROM actor WHERE birth_year > 1980 AND nationality = \"Italy\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 105,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT T2.roomName FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room  =  T2.RoomId GROUP BY T1.Room ORDER BY count(*) DESC LIMIT 1;",
+    "pred": "SELECT T2.roomId FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room = T2.RoomId GROUP BY T1.Room ORDER BY count(T1.Code) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 106,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM Reservations WHERE FirstName = \"ROY\" AND LastName  =  \"SWEAZY\";",
+    "pred": "SELECT count(*) FROM Reservations WHERE FirstName = \"ROY\" AND LastName = \"SWEAZY\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 107,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\" AND t2.year  >  2000;",
+    "pred": "SELECT COUNT ( DISTINCT t2.title ) FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\" AND t2.year > 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 108,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT YEAR FROM publication WHERE title  =  \"Making database systems usable\";",
+    "pred": "SELECT YEAR FROM publication WHERE title = \"Making database systems usable\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 109,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did  =  t2.did JOIN keyword AS t1 ON t1.kid  =  t2.kid WHERE t3.name  =  \"Databases\";",
+    "pred": "SELECT t1.keyword FROM DOMAIN AS t3 JOIN domain_keyword AS t2 ON t3.did = t2.did JOIN keyword AS t1 ON t1.kid = t2.kid WHERE t3.name = \"Databases\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 110,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1;",
+    "pred": "SELECT title FROM publication ORDER BY citation_num DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 111,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid  =  t1.jid WHERE t1.name  =  \"PVLDB\";",
+    "pred": "SELECT t2.citation_num FROM publication AS t2 JOIN journal AS t1 ON t2.jid = t1.jid WHERE t1.name = \"PVLDB\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 112,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT title FROM publication WHERE YEAR  >  2000;",
+    "pred": "SELECT * FROM organization WHERE continent > 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 113,
+    "db_id": "academic",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid  =  t1.kid JOIN publication AS t4 ON t4.pid  =  t2.pid JOIN journal AS t3 ON t4.jid  =  t3.jid WHERE t3.name  =  \"PVLDB\" AND t1.keyword  =  \"Keyword search\";",
+    "pred": "SELECT COUNT ( DISTINCT t4.title ) FROM publication_keyword AS t2 JOIN keyword AS t1 ON t2.kid = t1.kid JOIN publication AS t4 ON t4.pid = t2.pid JOIN journal AS t3 ON t4.jid = t3.jid WHERE t3.name = \"PVLDB\" AND t1.keyword = \"Keyword search\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 114,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT T1.booking_start_date ,  T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T2.bedroom_count  >  2",
+    "pred": "SELECT T1.booking_start_date , T1.booking_start_date FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T2.bedroom_count > 2",
+    "exec_result": 1
+  },
+  {
+    "idx": 115,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  \"Provisional\"",
+    "pred": "SELECT avg(room_count) FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = \"Provisional\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 116,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT min(bathroom_count) ,  max(bathroom_count) FROM Apartments",
+    "pred": "SELECT min(bathroom_count) , max(bathroom_count) FROM Apartments",
+    "exec_result": 1
+  },
+  {
+    "idx": 117,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT apt_type_code ,  max(room_count) ,  min(room_count) FROM Apartments GROUP BY apt_type_code",
+    "pred": "SELECT apt_type_code , max(room_count) , min(room_count) FROM Apartments GROUP BY apt_type_code",
+    "exec_result": 1
+  },
+  {
+    "idx": 118,
+    "db_id": "apartment_rentals",
+    "question": "",
+    "gold": "SELECT DISTINCT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id  =  T2.apt_id WHERE T1.booking_status_code  =  \"Confirmed\"",
+    "pred": "SELECT T2.apt_number FROM Apartment_Bookings AS T1 JOIN Apartments AS T2 ON T1.apt_id = T2.apt_id WHERE T1.booking_status_code = \"Confirmed\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 119,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT sum(duration) ,  max(duration) FROM trip WHERE bike_id  =  636",
+    "pred": "SELECT sum(duration) , max(duration) FROM trip WHERE bike_id = 636",
+    "exec_result": 1
+  },
+  {
+    "idx": 120,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT cloud_cover FROM weather WHERE zip_code  =  94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3",
+    "pred": "SELECT cloud_cover FROM weather WHERE zip_code = 94107 GROUP BY cloud_cover ORDER BY COUNT (*) DESC LIMIT 3",
+    "exec_result": 1
+  },
+  {
+    "idx": 121,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code  =  T2.zip_code GROUP BY T2.zip_code HAVING avg(T2.mean_temperature_f)  >  60",
+    "pred": "SELECT DISTINCT T1.id FROM trip AS T1 JOIN weather AS T2 ON T1.zip_code = T2.zip_code WHERE avg(mean_temperature_f) > 60",
+    "exec_result": 0
+  },
+  {
+    "idx": 122,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT id FROM trip ORDER BY duration LIMIT 1",
+    "pred": "SELECT id FROM trip ORDER BY duration LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 123,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT DISTINCT start_station_name FROM trip WHERE duration  <  100",
+    "pred": "SELECT DISTINCT start_station_name FROM trip WHERE duration < 100",
+    "exec_result": 1
+  },
+  {
+    "idx": 124,
+    "db_id": "bike_1",
+    "question": "",
+    "gold": "SELECT date ,  zip_code FROM weather WHERE max_temperature_f  >=  80",
+    "pred": "SELECT zip , max_temperature , date FROM daily WHERE max_temperature >= 80",
+    "exec_result": 0
+  },
+  {
+    "idx": 125,
+    "db_id": "browser_web",
+    "question": "",
+    "gold": "SELECT name ,  operating_system FROM web_client_accelerator WHERE CONNECTION != 'Broadband'",
+    "pred": "SELECT name , operating_system FROM web_client_accelerator WHERE connection != 'Broadband'",
+    "exec_result": 1
+  },
+  {
+    "idx": 126,
+    "db_id": "browser_web",
+    "question": "",
+    "gold": "SELECT count(*) FROM web_client_accelerator WHERE id NOT IN ( SELECT accelerator_id FROM accelerator_compatible_browser );",
+    "pred": "SELECT count(*) FROM web_client_accelerator WHERE id NOT IN (SELECT accelerator_id FROM accelerator_compatible_browser)",
+    "exec_result": 1
+  },
+  {
+    "idx": 127,
+    "db_id": "cinema",
+    "question": "",
+    "gold": "SELECT name ,  LOCATION FROM cinema WHERE capacity  >  (SELECT avg(capacity) FROM cinema)",
+    "pred": "SELECT name , LOCATION FROM cinema WHERE capacity > (SELECT avg(capacity) FROM cinema)",
+    "exec_result": 1
+  },
+  {
+    "idx": 128,
+    "db_id": "cinema",
+    "question": "",
+    "gold": "SELECT LOCATION ,  count(*) FROM cinema GROUP BY LOCATION",
+    "pred": "SELECT LOCATION , COUNT(*) FROM cinema GROUP BY LOCATION",
+    "exec_result": 1
+  },
+  {
+    "idx": 129,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",
+    "pred": "SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)",
+    "exec_result": 1
+  },
+  {
+    "idx": 130,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department ORDER BY budget DESC LIMIT 1",
+    "pred": "SELECT T1.department_name , T2.building FROM departments AS T1 JOIN department_stores AS T2 ON T1.dept_store_id = T2.dept_store_id ORDER BY T1.budget DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 131,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT count(*) FROM classroom WHERE building != 'Lamberton'",
+    "pred": "SELECT count(*) FROM classroom WHERE building != 'Lamberton'",
+    "exec_result": 1
+  },
+  {
+    "idx": 132,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT name FROM instructor WHERE dept_name  =  'Comp. Sci.'  AND salary  >  80000",
+    "pred": "SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.' AND salary > 80000",
+    "exec_result": 1
+  },
+  {
+    "idx": 133,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name FROM instructor WHERE name LIKE '%Soisalon%'",
+    "pred": "SELECT dept_name FROM instructor WHERE name = 'Soisalon-Sorofa'",
+    "exec_result": 0
+  },
+  {
+    "idx": 134,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT avg(T1.salary) ,  count(*) FROM instructor AS T1 JOIN department AS T2 ON T1.dept_name  =  T2.dept_name ORDER BY T2.budget DESC LIMIT 1",
+    "pred": "SELECT count(*) , avg(salary) FROM instructor WHERE dept_name = (SELECT dept_name FROM department ORDER BY budget DESC LIMIT 1)",
+    "exec_result": 0
+  },
+  {
+    "idx": 135,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT T2.name ,  T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id  =  T2.id JOIN student AS T3 ON T1.s_id  =  T3.id WHERE T3.dept_name  =  'Math'",
+    "pred": "SELECT T2.name , T2.salary FROM advisor AS T1 JOIN instructor AS T2 ON T1.i_id = T2.id JOIN student AS T3 ON T1.s_id = T3.id WHERE T3.dept_name = 'Math'",
+    "exec_result": 1
+  },
+  {
+    "idx": 136,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT dept_name ,  building FROM department WHERE budget  >  (SELECT avg(budget) FROM department)",
+    "pred": "SELECT dept_name , building FROM department WHERE budget > (SELECT avg(budget) FROM department)",
+    "exec_result": 1
+  },
+  {
+    "idx": 137,
+    "db_id": "college_2",
+    "question": "",
+    "gold": "SELECT max(capacity) ,  avg(capacity) ,  building FROM classroom GROUP BY building",
+    "pred": "SELECT max(capacity) , avg(capacity) FROM building GROUP BY buildingId",
+    "exec_result": 0
+  },
+  {
+    "idx": 138,
+    "db_id": "concert_singer",
+    "question": "",
+    "gold": "SELECT avg(age) ,  min(age) ,  max(age) FROM singer WHERE country  =  'France'",
+    "pred": "SELECT avg(age) , min(age) , max(age) FROM singer WHERE country = 'France'",
+    "exec_result": 1
+  },
+  {
+    "idx": 139,
+    "db_id": "concert_singer",
+    "question": "",
+    "gold": "SELECT country ,  count(*) FROM singer GROUP BY country",
+    "pred": "SELECT count(*) , country FROM singer GROUP BY country",
+    "exec_result": 1
+  },
+  {
+    "idx": 140,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE YEAR  <  1800",
+    "pred": "SELECT campus FROM campuses WHERE YEAR < 1800",
+    "exec_result": 1
+  },
+  {
+    "idx": 141,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM csu_fees WHERE campusfee  >  (SELECT avg(campusfee) FROM csu_fees)",
+    "pred": "SELECT count(*) FROM csu_fees WHERE campusfee > (SELECT avg(campusfee) FROM csu_fees)",
+    "exec_result": 1
+  },
+  {
+    "idx": 142,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM degrees GROUP BY campus ORDER BY sum(degrees) DESC LIMIT 1",
+    "pred": "SELECT T1.campus FROM campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus GROUP BY T1.campus ORDER BY sum(T2.degrees) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 143,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus  =  t2.id WHERE t2.campus  =  \"San Francisco State University\" AND t1.year  =  2000",
+    "pred": "SELECT t1.campusfee FROM csu_fees AS t1 JOIN campuses AS t2 ON t1.campus = t2.id WHERE t2.campus = \"San Francisco State University\" AND t1.year = 2000",
+    "exec_result": 1
+  },
+  {
+    "idx": 144,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT T1.campus FROM campuses AS t1 JOIN faculty AS t2 ON t1.id  =  t2.campus WHERE t2.faculty  >=  600 AND t2.faculty  <=  1000 AND T1.year  =  2004",
+    "pred": "SELECT campus FROM campuses WHERE faculty BETWEEN 600 AND 1000 AND YEAR = 2004",
+    "exec_result": 0
+  },
+  {
+    "idx": 145,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE YEAR  =  1958",
+    "pred": "SELECT campus FROM campuses WHERE YEAR = 1958",
+    "exec_result": 1
+  },
+  {
+    "idx": 146,
+    "db_id": "csu_1",
+    "question": "",
+    "gold": "SELECT campus FROM campuses WHERE county  =  \"Los Angeles\"",
+    "pred": "SELECT campus FROM campuses WHERE county = \"Los Angeles\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 147,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT date_valid_from ,  date_valid_to FROM Customers_cards WHERE card_number  =  \"4560596484842\"",
+    "pred": "SELECT date_valid_from , date_valid_to FROM Customers_cards WHERE card_number = 4560596484842",
+    "exec_result": 1
+  },
+  {
+    "idx": 148,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT customer_id ,  count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT customer_id , count(*) FROM Customers_cards GROUP BY customer_id ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 149,
+    "db_id": "customers_card_transactions",
+    "question": "",
+    "gold": "SELECT count(DISTINCT card_type_code) FROM Customers_Cards",
+    "pred": "SELECT count(DISTINCT card_type_code) FROM Customers_Cards",
+    "exec_result": 1
+  },
+  {
+    "idx": 150,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_id ,  T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Department Manager\"",
+    "pred": "SELECT T1.staff_id , T1.staff_gender FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Department Manager\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 151,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT product_id ,  product_type_code FROM products ORDER BY product_price LIMIT 1",
+    "pred": "SELECT product_id , product_type_code FROM products ORDER BY product_price LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 152,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Sales Person\" EXCEPT SELECT T1.staff_name ,  T1.staff_gender FROM staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id  =  T2.staff_id WHERE T2.job_title_code  =  \"Clerical Staff\"",
+    "pred": "SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Sales Person\" EXCEPT SELECT T1.staff_name , T1.staff_gender FROM Staff AS T1 JOIN Staff_Department_Assignments AS T2 ON T1.staff_id = T2.staff_id WHERE T2.job_title_code = \"Clerical Staff\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 153,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name ,  T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1",
+    "pred": "SELECT T1.staff_name , T2.job_title_code FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id ORDER BY T2.date_assigned_to DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 154,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT max(product_price) ,  min(product_price) ,  product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code",
+    "pred": "SELECT max(product_price) , min(product_price) , product_type_code FROM products GROUP BY product_type_code ORDER BY product_type_code",
+    "exec_result": 1
+  },
+  {
+    "idx": 155,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT avg(total_amount_purchased) ,  avg(total_value_purchased) FROM Product_Suppliers WHERE supplier_id  =  (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)",
+    "pred": "SELECT avg(total_amount_purchased) , avg(total_1_purchased) FROM Product_Suppliers WHERE supplier_id = (SELECT supplier_id FROM Product_Suppliers GROUP BY supplier_id ORDER BY count(*) DESC LIMIT 1)",
+    "exec_result": 0
+  },
+  {
+    "idx": 156,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT count(DISTINCT product_type_code) FROM products",
+    "pred": "SELECT count(DISTINCT product_type_code) FROM products",
+    "exec_result": 1
+  },
+  {
+    "idx": 157,
+    "db_id": "department_store",
+    "question": "",
+    "gold": "SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id  =  T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*)  >  1",
+    "pred": "SELECT T1.staff_name FROM staff AS T1 JOIN staff_department_assignments AS T2 ON T1.staff_id = T2.staff_id GROUP BY T2.staff_id HAVING COUNT (*) > 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 158,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT T1.date_of_treatment ,  T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id  =  T2.professional_id",
+    "pred": "SELECT T1.date_of_treatment , T2.first_name FROM Treatments AS T1 JOIN Professionals AS T2 ON T1.professional_id = T2.professional_id",
+    "exec_result": 1
+  },
+  {
+    "idx": 159,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT DISTINCT T1.date_arrived ,  T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id",
+    "pred": "SELECT DISTINCT T1.date_arrived , T1.date_departed FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.date_departed IS NOT NULL",
+    "exec_result": 1
+  },
+  {
+    "idx": 160,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT email_address ,  cell_number ,  home_phone FROM professionals",
+    "pred": "SELECT email_address , cell_number , home_phone FROM professionals",
+    "exec_result": 1
+  },
+  {
+    "idx": 161,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "select name from dogs where dog_id not in ( select dog_id from treatments group by dog_id having sum(cost_of_treatment)  >  1000 )",
+    "pred": "SELECT DISTINCT T1.name FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id GROUP BY T1.dog_id HAVING sum(T2.cost_of_treatment) <= 1000",
+    "exec_result": 0
+  },
+  {
+    "idx": 162,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )",
+    "pred": "SELECT count(*) FROM Professionals WHERE professional_id NOT IN ( SELECT professional_id FROM Treatments )",
+    "exec_result": 1
+  },
+  {
+    "idx": 163,
+    "db_id": "dog_kennels",
+    "question": "",
+    "gold": "SELECT T1.name ,  T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id WHERE T1.breed_code  =  ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+    "pred": "SELECT T1.name , T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id WHERE T1.breed_code = ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+    "exec_result": 1
+  },
+  {
+    "idx": 164,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Comptroller ,  COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1",
+    "pred": "SELECT Comptroller , COUNT(*) FROM party GROUP BY Comptroller ORDER BY COUNT(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 165,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Lieutenant_Governor ,  Comptroller FROM party WHERE Party  =  \"Democratic\"",
+    "pred": "SELECT Lieutenant_Governor , Comptroller FROM party WHERE Party = \"Democratic\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 166,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT T2.Delegate ,  T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id  =  T2.District",
+    "pred": "SELECT T2.Delegate , T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = T2.District",
+    "exec_result": 1
+  },
+  {
+    "idx": 167,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)",
+    "pred": "SELECT Party FROM party WHERE Party_ID NOT IN (SELECT Party FROM election)",
+    "exec_result": 1
+  },
+  {
+    "idx": 168,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT Party FROM party GROUP BY Party HAVING COUNT(*)  >=  2",
+    "pred": "SELECT Party FROM party GROUP BY Party HAVING COUNT(*) >= 2",
+    "exec_result": 1
+  },
+  {
+    "idx": 169,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT avg(Population) FROM county",
+    "pred": "SELECT avg(Population) FROM county",
+    "exec_result": 1
+  },
+  {
+    "idx": 170,
+    "db_id": "election",
+    "question": "",
+    "gold": "SELECT T2.Party ,  COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party  =  T2.Party_ID GROUP BY T1.Party",
+    "pred": "SELECT T2.Party , COUNT(*) FROM election AS T1 JOIN party AS T2 ON T1.Party = T2.Party_ID GROUP BY T1.Party",
+    "exec_result": 1
+  },
+  {
+    "idx": 171,
+    "db_id": "flight_company",
+    "question": "",
+    "gold": "SELECT T1.name ,  T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id  =  T2.company_id",
+    "pred": "SELECT T1.name , T1.type FROM operate_company AS T1 JOIN flight AS t2 ON T1.id = T2.company_id",
+    "exec_result": 1
+  },
+  {
+    "idx": 172,
+    "db_id": "flight_company",
+    "question": "",
+    "gold": "SELECT TYPE ,  count(*) FROM operate_company GROUP BY TYPE ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT name , count(*) FROM organization GROUP BY name ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 173,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT DISTINCT driverid ,  STOP FROM pitstops WHERE duration  <  (SELECT max(duration) FROM pitstops WHERE raceid  =  841)",
+    "pred": "SELECT driverid , STOP FROM pitstops WHERE duration < (SELECT min(duration) FROM pitstops WHERE raceid = 841)",
+    "exec_result": 1
+  },
+  {
+    "idx": 174,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011",
+    "pred": "SELECT name FROM races WHERE YEAR BETWEEN 2009 AND 2011",
+    "exec_result": 1
+  },
+  {
+    "idx": 175,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT name FROM races WHERE YEAR = 2017",
+    "pred": "SELECT name FROM races WHERE YEAR = 2017",
+    "exec_result": 1
+  },
+  {
+    "idx": 176,
+    "db_id": "formula_1",
+    "question": "",
+    "gold": "SELECT DISTINCT name FROM races ORDER BY name DESC",
+    "pred": "SELECT name FROM races ORDER BY name DESC",
+    "exec_result": 1
+  },
+  {
+    "idx": 177,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT MAX ( highest_elevation ) FROM highlow;",
+    "pred": "SELECT MAX ( highest_elevation ) FROM highlow",
+    "exec_result": 1
+  },
+  {
+    "idx": 178,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 179,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river WHERE traverse  =  \"texas\" ) AND traverse  =  \"texas\";",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river WHERE traverse = \"texas\" ) AND traverse = \"texas\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 180,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 181,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 182,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation  =  ( SELECT MIN ( lowest_elevation ) FROM highlow ) );",
+    "pred": "SELECT river_name FROM river WHERE traverse IN ( SELECT state_name FROM highlow WHERE lowest_elevation = ( SELECT MIN ( lowest_elevation ) FROM highlow ) )",
+    "exec_result": 1
+  },
+  {
+    "idx": 183,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );",
+    "pred": "SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )",
+    "exec_result": 1
+  },
+  {
+    "idx": 184,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 185,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 186,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE river_name  =  \"ohio\";",
+    "pred": "SELECT traverse FROM river WHERE river_name = \"ohio\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 187,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT LENGTH FROM river WHERE river_name  =  \"rio grande\";",
+    "pred": "SELECT LENGTH FROM river WHERE river_name = \"rio grande\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 188,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 189,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE LENGTH  =  ( SELECT MIN ( LENGTH ) FROM river );",
+    "pred": "SELECT river_name FROM river WHERE LENGTH = ( SELECT MIN ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 190,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT LENGTH FROM river WHERE river_name  =  \"rio grande\";",
+    "pred": "SELECT LENGTH FROM river WHERE river_name = \"rio grande\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 191,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1;",
+    "pred": "SELECT river_name FROM river GROUP BY ( river_name ) ORDER BY COUNT ( DISTINCT traverse ) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 192,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT traverse FROM river WHERE LENGTH  =  ( SELECT MAX ( LENGTH ) FROM river );",
+    "pred": "SELECT traverse FROM river WHERE LENGTH = ( SELECT MAX ( LENGTH ) FROM river )",
+    "exec_result": 1
+  },
+  {
+    "idx": 193,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT state_name FROM highlow WHERE highest_elevation  =  ( SELECT MAX ( highest_elevation ) FROM highlow );",
+    "pred": "SELECT state_name FROM highlow WHERE highest_elevation = ( SELECT MAX ( highest_elevation ) FROM highlow )",
+    "exec_result": 1
+  },
+  {
+    "idx": 194,
+    "db_id": "geo",
+    "question": "",
+    "gold": "SELECT river_name FROM river WHERE traverse  =  \"illinois\";",
+    "pred": "SELECT river_name FROM river WHERE traverse = \"illinois\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 195,
+    "db_id": "hospital_1",
+    "question": "",
+    "gold": "SELECT DISTINCT blockcode FROM room WHERE unavailable  =  0",
+    "pred": "SELECT DISTINCT blockcode FROM room WHERE unavailable = 0",
+    "exec_result": 1
+  },
+  {
+    "idx": 196,
+    "db_id": "hospital_1",
+    "question": "",
+    "gold": "SELECT DISTINCT name FROM medication ORDER BY name",
+    "pred": "SELECT DISTINCT name FROM medication ORDER BY name",
+    "exec_result": 1
+  },
+  {
+    "idx": 197,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN papers AS t3 ON t2.paperid  =  t3.paperid WHERE  t1.fname  =  \"Jeremy\" AND t1.lname  =  \"Gibbons\"",
+    "pred": "SELECT t3.title FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN papers AS t3 ON t2.paperid = t3.paperid WHERE t1.fname = \"Jeremy\" AND t1.lname = \"Gibbons\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 198,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT DISTINCT t1.fname ,  t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid  =  t2.authid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  \"Google\"",
+    "pred": "SELECT DISTINCT t1.fname , t1.lname FROM authors AS t1 JOIN authorship AS t2 ON t1.authid = t2.authid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = \"Google\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 199,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid  =  t2.paperid JOIN inst AS t3 ON t2.instid  =  t3.instid WHERE t3.name  =  \"Indiana University\"",
+    "pred": "SELECT DISTINCT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid JOIN inst AS t3 ON t2.instid = t3.instid WHERE t3.name = \"Indiana University\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 200,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT fname FROM authors ORDER BY fname",
+    "pred": "SELECT fname FROM authors ORDER BY fname",
+    "exec_result": 1
+  },
+  {
+    "idx": 201,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t2.title FROM authorship AS t1 JOIN papers AS t2 ON t1.paperid  =  t2.paperid WHERE t1.authorder  =  (SELECT max(authorder) FROM authorship)",
+    "pred": "SELECT t1.title FROM papers AS t1 JOIN authorship AS t2 ON t1.paperid = t2.paperid GROUP BY t2.paperid ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 202,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM papers",
+    "pred": "SELECT count(*) FROM organization",
+    "exec_result": 0
+  },
+  {
+    "idx": 203,
+    "db_id": "icfp_1",
+    "question": "",
+    "gold": "SELECT t1.country FROM inst AS t1 JOIN authorship AS t2 ON t1.instid  =  t2.instid JOIN papers AS t3 ON t2.paperid  =  t3.paperid GROUP BY t1.country ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT country FROM inst GROUP BY country ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 204,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT nationality FROM actor WHERE name  =  \"Christoph Waltz\";",
+    "pred": "SELECT nationality FROM actor WHERE name = \"Christoph Waltz\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 205,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT name FROM actor WHERE nationality  =  \"Afghanistan\";",
+    "pred": "SELECT name FROM actor WHERE nationality = \"Afghanistan\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 206,
+    "db_id": "imdb",
+    "question": "",
+    "gold": "SELECT name FROM actor WHERE birth_year  >  1980 AND nationality  =  \"Italy\";",
+    "pred": "SELECT name FROM actor WHERE birth_year > 1980 AND nationality = \"Italy\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 207,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT T2.roomName FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room  =  T2.RoomId GROUP BY T1.Room ORDER BY count(*) DESC LIMIT 1;",
+    "pred": "SELECT T2.roomId FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room = T2.RoomId GROUP BY T1.Room ORDER BY count(T1.Code) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 208,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM Reservations WHERE FirstName = \"ROY\" AND LastName  =  \"SWEAZY\";",
+    "pred": "SELECT count(*) FROM Reservations WHERE FirstName = \"ROY\" AND LastName = \"SWEAZY\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 209,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT roomName ,  RoomId FROM Rooms WHERE basePrice  >  160 AND maxOccupancy  >  2;",
+    "pred": "SELECT * FROM organization WHERE continent > 2000",
+    "exec_result": 0
+  },
+  {
+    "idx": 210,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT roomName ,  decor FROM Rooms WHERE bedtype  =  'King' ORDER BY basePrice;",
+    "pred": "SELECT roomName , decor FROM Rooms WHERE bedtype = 'King' ORDER BY basePrice",
+    "exec_result": 1
+  },
+  {
+    "idx": 211,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT roomName FROM Rooms WHERE basePrice  >  ( SELECT avg(basePrice) FROM Rooms );",
+    "pred": "SELECT roomName FROM Rooms WHERE basePrice > (SELECT avg(basePrice) FROM Rooms)",
+    "exec_result": 1
+  },
+  {
+    "idx": 212,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT bedType ,  avg(basePrice) FROM Rooms GROUP BY bedType;",
+    "pred": "SELECT bedType , avg(basePrice) FROM Rooms GROUP BY bedType",
+    "exec_result": 1
+  },
+  {
+    "idx": 213,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT T2.roomName FROM Reservations AS T1 JOIN Rooms AS T2 ON T1.Room  =  T2.RoomId GROUP BY T1.Room ORDER BY count(*) DESC LIMIT 1;",
+    "pred": "SELECT room FROM reservations GROUP BY room ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 214,
+    "db_id": "inn_1",
+    "question": "",
+    "gold": "SELECT RoomId ,  roomName FROM Rooms ORDER BY basePrice DESC LIMIT 1;",
+    "pred": "SELECT roomName FROM Rooms ORDER BY basePrice DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 215,
+    "db_id": "machine_repair",
+    "question": "",
+    "gold": "SELECT Team ,  Starting_Year FROM technician",
+    "pred": "SELECT Team , Starting_Year FROM technician",
+    "exec_result": 1
+  },
+  {
+    "idx": 216,
+    "db_id": "machine_repair",
+    "question": "",
+    "gold": "SELECT Starting_Year FROM technician ORDER BY Age DESC LIMIT 1",
+    "pred": "SELECT Starting_Year FROM technician ORDER BY Age DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 217,
+    "db_id": "machine_repair",
+    "question": "",
+    "gold": "SELECT T3.Name FROM repair_assignment AS T1 JOIN machine AS T2 ON T1.machine_id  =  T2.machine_id JOIN technician AS T3 ON T1.technician_ID  =  T3.technician_ID WHERE T2.value_points  >  70",
+    "pred": "SELECT T3.Name FROM repair_assignment AS T1 JOIN machine AS T2 ON T1.machine_id = T2.machine_id JOIN technician AS T3 ON T1.technician_ID = T3.technician_ID WHERE T2.1_points > 70",
+    "exec_result": 0
+  },
+  {
+    "idx": 218,
+    "db_id": "manufactory_1",
+    "question": "",
+    "gold": "SELECT name FROM manufacturers WHERE revenue BETWEEN 100 AND 150",
+    "pred": "SELECT name FROM manufacturers WHERE revenue BETWEEN 100 AND 150",
+    "exec_result": 1
+  },
+  {
+    "idx": 219,
+    "db_id": "manufactory_1",
+    "question": "",
+    "gold": "SELECT name ,  headquarter ,  revenue FROM manufacturers ORDER BY revenue DESC",
+    "pred": "SELECT name , headquarter , revenue FROM manufacturers ORDER BY revenue DESC",
+    "exec_result": 1
+  },
+  {
+    "idx": 220,
+    "db_id": "manufactory_1",
+    "question": "",
+    "gold": "SELECT name ,  headquarter FROM manufacturers ORDER BY revenue DESC",
+    "pred": "SELECT name , headquarter FROM manufacturers ORDER BY revenue DESC",
+    "exec_result": 1
+  },
+  {
+    "idx": 221,
+    "db_id": "manufactory_1",
+    "question": "",
+    "gold": "SELECT name ,  headquarter ,  founder FROM manufacturers ORDER BY revenue DESC LIMIT 1",
+    "pred": "SELECT name , headquarter , founder FROM manufacturers ORDER BY revenue DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 222,
+    "db_id": "manufacturer",
+    "question": "",
+    "gold": "SELECT t1.manufacturer_id ,  t1.num_of_shops FROM manufacturer AS t1 JOIN furniture_manufacte AS t2 ON t1.manufacturer_id  =  t2.manufacturer_id ORDER BY t2.Price_in_Dollar DESC LIMIT 1",
+    "pred": "SELECT T1.Shop_id , count(*) FROM shop AS T1 JOIN furniture AS T2 ON T1.Shop_id = T2.Shop_id JOIN furniture_manufacte AS T3 ON T2.Furniture_ID = T3.Furniture_ID GROUP BY T1.Shop_id ORDER BY max(T3.Price_in_Dollar) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 223,
+    "db_id": "manufacturer",
+    "question": "",
+    "gold": "SELECT avg(Num_of_Factories) FROM manufacturer WHERE num_of_shops  >  20",
+    "pred": "SELECT avg(num_of_shops) FROM manufacturer WHERE num_of_shops > 20",
+    "exec_result": 0
+  },
+  {
+    "idx": 224,
+    "db_id": "medicine_enzyme_interaction",
+    "question": "",
+    "gold": "SELECT name FROM enzyme WHERE name LIKE \"%ALA%\"",
+    "pred": "SELECT name FROM enzyme WHERE name LIKE '%ALA%'",
+    "exec_result": 1
+  },
+  {
+    "idx": 225,
+    "db_id": "medicine_enzyme_interaction",
+    "question": "",
+    "gold": "SELECT name ,  LOCATION FROM enzyme",
+    "pred": "SELECT name , LOCATION FROM enzyme",
+    "exec_result": 1
+  },
+  {
+    "idx": 226,
+    "db_id": "medicine_enzyme_interaction",
+    "question": "",
+    "gold": "SELECT name FROM enzyme WHERE product != 'Heme'",
+    "pred": "SELECT name FROM enzyme WHERE product != 'Heme'",
+    "exec_result": 1
+  },
+  {
+    "idx": 227,
+    "db_id": "music_4",
+    "question": "",
+    "gold": "SELECT avg(Age) FROM artist",
+    "pred": "SELECT avg(Age) FROM artist",
+    "exec_result": 1
+  },
+  {
+    "idx": 228,
+    "db_id": "music_4",
+    "question": "",
+    "gold": "SELECT Date_of_ceremony ,  RESULT FROM music_festival",
+    "pred": "SELECT Date_of_ceremony , RESULT FROM music_festival",
+    "exec_result": 1
+  },
+  {
+    "idx": 229,
+    "db_id": "music_4",
+    "question": "",
+    "gold": "SELECT Category FROM music_festival GROUP BY Category HAVING COUNT(*)  >  1",
+    "pred": "SELECT Category FROM music_festival GROUP BY Category HAVING COUNT(*) > 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 230,
+    "db_id": "musical",
+    "question": "",
+    "gold": "SELECT Nominee FROM musical GROUP BY Nominee HAVING COUNT(*)  >  2",
+    "pred": "SELECT nominee FROM nomina WHERE nomination_count > 2",
+    "exec_result": 0
+  },
+  {
+    "idx": 231,
+    "db_id": "musical",
+    "question": "",
+    "gold": "SELECT Nominee FROM musical GROUP BY Nominee ORDER BY COUNT(*) DESC LIMIT 1",
+    "pred": "SELECT Nominee FROM musical GROUP BY Nominee ORDER BY COUNT(*) DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 232,
+    "db_id": "network_1",
+    "question": "",
+    "gold": "SELECT grade FROM Highschooler",
+    "pred": "SELECT grade FROM Highschooler",
+    "exec_result": 1
+  },
+  {
+    "idx": 233,
+    "db_id": "network_1",
+    "question": "",
+    "gold": "SELECT ID FROM Highschooler WHERE name  =  \"Kyle\"",
+    "pred": "SELECT id FROM person WHERE name = \"Kyle\"",
+    "exec_result": 0
+  },
+  {
+    "idx": 234,
+    "db_id": "network_1",
+    "question": "",
+    "gold": "SELECT T2.name ,  count(*) FROM Likes AS T1 JOIN Highschooler AS T2 ON T1.student_id  =  T2.id GROUP BY T1.student_id",
+    "pred": "SELECT name , num_likes FROM Highschooler",
+    "exec_result": 0
+  },
+  {
+    "idx": 235,
+    "db_id": "perpetrator",
+    "question": "",
+    "gold": "SELECT T1.Name FROM people AS T1 JOIN perpetrator AS T2 ON T1.People_ID  =  T2.People_ID WHERE T2.Country != \"China\"",
+    "pred": "SELECT Name FROM perpetrator WHERE Country != \"China\"",
+    "exec_result": 0
+  },
+  {
+    "idx": 236,
+    "db_id": "perpetrator",
+    "question": "",
+    "gold": "SELECT Name FROM People ORDER BY Height ASC",
+    "pred": "SELECT name FROM teacher ORDER BY height ASC",
+    "exec_result": 0
+  },
+  {
+    "idx": 237,
+    "db_id": "perpetrator",
+    "question": "",
+    "gold": "SELECT T1.Height FROM people AS T1 JOIN perpetrator AS T2 ON T1.People_ID  =  T2.People_ID ORDER BY T2.Injured DESC",
+    "pred": "SELECT Height FROM perpetrator ORDER BY Injured DESC",
+    "exec_result": 0
+  },
+  {
+    "idx": 238,
+    "db_id": "product_catalog",
+    "question": "",
+    "gold": "SELECT attribute_data_type FROM Attribute_Definitions WHERE attribute_name  =  \"Green\"",
+    "pred": "SELECT attribute_data_type FROM Attribute_Definitions WHERE attribute_name = \"Green\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 239,
+    "db_id": "product_catalog",
+    "question": "",
+    "gold": "SELECT avg(price_in_euros) ,  min(price_in_euros) FROM catalog_contents",
+    "pred": "SELECT avg(unit_price) , min(unit_price) FROM products",
+    "exec_result": 0
+  },
+  {
+    "idx": 240,
+    "db_id": "product_catalog",
+    "question": "",
+    "gold": "SELECT t1.attribute_name ,  t1.attribute_id FROM Attribute_Definitions AS t1 JOIN Catalog_Contents_Additional_Attributes AS t2 ON t1.attribute_id  =  t2.attribute_id WHERE t2.attribute_value  =  0",
+    "pred": "SELECT attribute_name , attribute_id FROM Attribute_Definitions WHERE attribute_1 = 0",
+    "exec_result": 0
+  },
+  {
+    "idx": 241,
+    "db_id": "protein_institute",
+    "question": "",
+    "gold": "SELECT name FROM building WHERE height_feet  >=  200 AND floors  >=  20",
+    "pred": "SELECT name FROM building WHERE height_feet >= 200 AND floor_count >= 20",
+    "exec_result": 0
+  },
+  {
+    "idx": 242,
+    "db_id": "protein_institute",
+    "question": "",
+    "gold": "SELECT name FROM building EXCEPT SELECT T1.name FROM building AS T1 JOIN institution AS T2 ON T1.building_id  =  T2.building_id WHERE T2.founded  =  2003",
+    "pred": "SELECT name FROM organization WHERE founding_year != 2003",
+    "exec_result": 0
+  },
+  {
+    "idx": 243,
+    "db_id": "race_track",
+    "question": "",
+    "gold": "SELECT name ,  LOCATION ,  seating FROM track ORDER BY year_opened DESC LIMIT 1",
+    "pred": "SELECT name , LOCATION , seating FROM track ORDER BY year_opened DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 244,
+    "db_id": "race_track",
+    "question": "",
+    "gold": "SELECT name ,  CLASS ,  date FROM race",
+    "pred": "SELECT name , CLASS , date FROM race",
+    "exec_result": 1
+  },
+  {
+    "idx": 245,
+    "db_id": "race_track",
+    "question": "",
+    "gold": "SELECT CLASS FROM race GROUP BY CLASS HAVING count(*)  >=  2",
+    "pred": "SELECT CLASS FROM race GROUP BY CLASS HAVING count(*) >= 2",
+    "exec_result": 1
+  },
+  {
+    "idx": 246,
+    "db_id": "race_track",
+    "question": "",
+    "gold": "SELECT name ,  seating FROM track WHERE year_opened  >  2000 ORDER BY seating",
+    "pred": "SELECT name , seating FROM track WHERE year_opened > 2000 ORDER BY seating",
+    "exec_result": 1
+  },
+  {
+    "idx": 247,
+    "db_id": "race_track",
+    "question": "",
+    "gold": "SELECT CLASS FROM race GROUP BY CLASS ORDER BY count(*) DESC LIMIT 1",
+    "pred": "SELECT race FROM race GROUP BY race ORDER BY count(*) DESC LIMIT 1",
+    "exec_result": 0
+  },
+  {
+    "idx": 248,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"san francisco\" AND t1.food_type  =  \"french\" AND t1.rating  =  ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"san francisco\" AND t1.food_type  =  \"french\" );",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"san francisco\" AND t1.food_type = \"french\" AND t1.rating = ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"san francisco\" AND t1.food_type = \"french\" )",
+    "exec_result": 1
+  },
+  {
+    "idx": 249,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"mountain view\" AND t1.food_type  =  \"arabic\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"mountain view\" AND t1.food_type = \"arabic\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 250,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"mountain view\" AND t1.food_type  =  \"arabic\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"mountain view\" AND t1.food_type = \"arabic\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 251,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.region  =  \"bay area\" AND t1.food_type  =  \"chinese\";",
+    "pred": "SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.region = \"bay area\" AND t1.food_type = \"chinese\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 252,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  \"yosemite and mono lake area\" AND t1.food_type  =  \"french\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = \"yosemite and mono lake area\" AND t1.food_type = \"french\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 253,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  \"bay area\" AND t1.food_type  =  \"american\" AND t1.rating  =  ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.region  =  \"bay area\" AND t1.food_type  =  \"american\" );",
+    "pred": "SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = \"bay area\" AND t1.food_type = \"american\" AND t1.rating = ( SELECT MAX ( t1.rating ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.region = \"bay area\" AND t1.food_type = \"american\" )",
+    "exec_result": 1
+  },
+  {
+    "idx": 254,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"bethel island\" AND t2.street_name  =  \"bethel island rd\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"bethel island\" AND t2.street_name = \"bethel island rd\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 255,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  \"yosemite and mono lake area\" AND t1.food_type  =  \"french\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = \"yosemite and mono lake area\" AND t1.food_type = \"french\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 256,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"san francisco\" AND t2.street_name  =  \"buchanan\" AND t1.food_type  =  \"arabic\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"san francisco\" AND t2.street_name = \"buchanan\" AND t1.food_type = \"arabic\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 257,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"san francisco\" AND t2.street_name  =  \"buchanan\" AND t1.food_type  =  \"arabic\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"san francisco\" AND t2.street_name = \"buchanan\" AND t1.food_type = \"arabic\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 258,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name WHERE t2.county  =  \"santa cruz county\" AND t1.name  =  \"jamerican cuisine\";",
+    "pred": "SELECT COUNT ( * ) FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name WHERE t2.county = \"santa cruz county\" AND t1.food_type = \"jamerican cuisine\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 259,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t2.house_number  ,  t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id  =  t2.restaurant_id WHERE t2.city_name  =  \"san francisco\" AND t2.street_name  =  \"buchanan\" AND t1.food_type  =  \"arabic\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t2.house_number , t1.name FROM restaurant AS t1 JOIN LOCATION AS t2 ON t1.id = t2.restaurant_id WHERE t2.city_name = \"san francisco\" AND t2.street_name = \"buchanan\" AND t1.food_type = \"arabic\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 260,
+    "db_id": "restaurants",
+    "question": "",
+    "gold": "SELECT t3.house_number  ,  t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name  =  t2.city_name JOIN LOCATION AS t3 ON t1.id  =  t3.restaurant_id WHERE t2.region  =  \"yosemite and mono lake area\" AND t1.food_type  =  \"french\" AND t1.rating  >  2.5;",
+    "pred": "SELECT t3.house_number , t1.name FROM restaurant AS t1 JOIN geographic AS t2 ON t1.city_name = t2.city_name JOIN LOCATION AS t3 ON t1.id = t3.restaurant_id WHERE t2.region = \"yosemite and mono lake area\" AND t1.food_type = \"french\" AND t1.rating > 2.5",
+    "exec_result": 1
+  },
+  {
+    "idx": 261,
+    "db_id": "ship_1",
+    "question": "",
+    "gold": "SELECT rank FROM captain WHERE CLASS  =  'Cutter' INTERSECT SELECT rank FROM captain WHERE CLASS  =  'Armed schooner'",
+    "pred": "SELECT rank FROM captain WHERE CLASS = 'Cutter' INTERSECT SELECT rank FROM captain WHERE CLASS = 'Armed schooner'",
+    "exec_result": 1
+  },
+  {
+    "idx": 262,
+    "db_id": "ship_1",
+    "question": "",
+    "gold": "SELECT count(*) FROM ship",
+    "pred": "SELECT count(*) FROM ship",
+    "exec_result": 1
+  },
+  {
+    "idx": 263,
+    "db_id": "ship_1",
+    "question": "",
+    "gold": "SELECT count(*) ,  rank FROM captain WHERE age  <  50 GROUP BY rank",
+    "pred": "SELECT count(*) , rank FROM captain WHERE age < 50 GROUP BY rank",
+    "exec_result": 1
+  },
+  {
+    "idx": 264,
+    "db_id": "ship_1",
+    "question": "",
+    "gold": "SELECT t1.name FROM ship AS t1 JOIN captain AS t2 ON t1.ship_id  =  t2.ship_id ORDER BY t2.age LIMIT 1",
+    "pred": "SELECT t1.name FROM ship AS t1 JOIN captain AS t2 ON t1.ship_id = t2.ship_id ORDER BY t2.age LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 265,
+    "db_id": "ship_1",
+    "question": "",
+    "gold": "SELECT name FROM captain ORDER BY age LIMIT 1",
+    "pred": "SELECT name FROM captain ORDER BY age LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 266,
+    "db_id": "storm_record",
+    "question": "",
+    "gold": "SELECT region_name FROM region WHERE region_id NOT IN (SELECT region_id FROM affected_region)",
+    "pred": "SELECT region_name FROM region WHERE region_id NOT IN (SELECT region_id FROM affected_region)",
+    "exec_result": 1
+  },
+  {
+    "idx": 267,
+    "db_id": "storm_record",
+    "question": "",
+    "gold": "SELECT region_name FROM region WHERE region_name != 'Denmark'",
+    "pred": "SELECT region_name FROM region WHERE region_name != 'Denmark'",
+    "exec_result": 1
+  },
+  {
+    "idx": 268,
+    "db_id": "student_1",
+    "question": "",
+    "gold": "SELECT classroom ,  count(*) FROM list WHERE grade  =  \"0\" GROUP BY classroom",
+    "pred": "SELECT count(*) , grade FROM list WHERE classroom = \"0\" GROUP BY grade",
+    "exec_result": 0
+  },
+  {
+    "idx": 269,
+    "db_id": "student_1",
+    "question": "",
+    "gold": "SELECT classroom ,  count(DISTINCT grade) FROM list GROUP BY classroom",
+    "pred": "SELECT classroom , count(*) FROM list GROUP BY classroom",
+    "exec_result": 1
+  },
+  {
+    "idx": 270,
+    "db_id": "student_1",
+    "question": "",
+    "gold": "SELECT firstname FROM list WHERE classroom  =  108",
+    "pred": "SELECT DISTINCT firstname FROM list WHERE classroom = 108",
+    "exec_result": 1
+  },
+  {
+    "idx": 271,
+    "db_id": "student_1",
+    "question": "",
+    "gold": "SELECT classroom ,  count(DISTINCT grade) FROM list GROUP BY classroom",
+    "pred": "SELECT classroom , count(DISTINCT grade) FROM list GROUP BY classroom",
+    "exec_result": 1
+  },
+  {
+    "idx": 272,
+    "db_id": "tracking_share_transactions",
+    "question": "",
+    "gold": "SELECT investor_id ,  COUNT(*) FROM TRANSACTIONS WHERE transaction_type_code  =  \"SALE\" GROUP BY investor_id",
+    "pred": "SELECT T2.investor_id , COUNT(*) FROM INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id = T2.investor_id WHERE T2.transaction_type_code = \"SALE\" GROUP BY T2.investor_id HAVING COUNT(*) > 0",
+    "exec_result": 1
+  },
+  {
+    "idx": 273,
+    "db_id": "tracking_share_transactions",
+    "question": "",
+    "gold": "SELECT transaction_id FROM TRANSACTIONS WHERE transaction_type_code  =  'PUR'",
+    "pred": "SELECT transaction_id FROM TRANSACTIONS WHERE transaction_type_code = 'PUR'",
+    "exec_result": 1
+  },
+  {
+    "idx": 274,
+    "db_id": "tracking_share_transactions",
+    "question": "",
+    "gold": "SELECT T1.Investor_details FROM  INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id  =  T2.investor_id WHERE T2.share_count  >  100",
+    "pred": "SELECT T1.Investor_details FROM INVESTORS AS T1 JOIN TRANSACTIONS AS T2 ON T1.investor_id = T2.investor_id WHERE T2.share_count > 100",
+    "exec_result": 1
+  },
+  {
+    "idx": 275,
+    "db_id": "tracking_share_transactions",
+    "question": "",
+    "gold": "SELECT investor_id ,  COUNT(*) FROM TRANSACTIONS GROUP BY investor_id",
+    "pred": "SELECT count(*) , investor_id FROM TRANSACTIONS GROUP BY investor_id",
+    "exec_result": 1
+  },
+  {
+    "idx": 276,
+    "db_id": "university_basketball",
+    "question": "",
+    "gold": "SELECT founded FROM university ORDER BY enrollment DESC LIMIT 1",
+    "pred": "SELECT founded FROM university ORDER BY enrollment DESC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 277,
+    "db_id": "university_basketball",
+    "question": "",
+    "gold": "SELECT enrollment ,  primary_conference FROM university ORDER BY founded LIMIT 1",
+    "pred": "SELECT enrollment , primary_conference FROM university ORDER BY founded LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 278,
+    "db_id": "university_basketball",
+    "question": "",
+    "gold": "SELECT count(*) ,  affiliation FROM university WHERE enrollment  >  20000 GROUP BY affiliation",
+    "pred": "SELECT count(*) , affiliation FROM university WHERE enrollment > 20000 GROUP BY affiliation",
+    "exec_result": 1
+  },
+  {
+    "idx": 279,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT Name FROM WINE WHERE YEAR  =  \"2008\"",
+    "pred": "SELECT Name FROM WINE WHERE YEAR = 2008",
+    "exec_result": 1
+  },
+  {
+    "idx": 280,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT Name ,  Score FROM WINE",
+    "pred": "SELECT Name , Score FROM WINE",
+    "exec_result": 1
+  },
+  {
+    "idx": 281,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT Winery FROM WINE ORDER BY SCORE LIMIT 1",
+    "pred": "SELECT Winery FROM WINE ORDER BY SCORE LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 282,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT T2.Winery FROM GRAPES AS T1 JOIN WINE AS T2 ON T1.GRAPE  =  T2.GRAPE WHERE T1.Color  =  \"White\" GROUP BY T2.Winery ORDER BY count(*) DESC LIMIT 3",
+    "pred": "SELECT Winery FROM WINE WHERE Grape = \"White\" GROUP BY Winery ORDER BY COUNT(*) DESC LIMIT 3",
+    "exec_result": 0
+  },
+  {
+    "idx": 283,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT DISTINCT T2.Name FROM APPELLATIONs AS T1 JOIN WINE AS T2 ON T1.Appelation  =  T2.Appelation WHERE T1.Area  =  \"North Coast\"",
+    "pred": "SELECT DISTINCT T2.Name FROM APPELLATIONs AS T1 JOIN WINE AS T2 ON T1.Appelation = T2.Appelation WHERE T1.Area = \"North Coast\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 284,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT Winery FROM WINE GROUP BY Winery HAVING count(*)  >=  4",
+    "pred": "SELECT Winery FROM WINE GROUP BY Winery HAVING count(*) >= 4",
+    "exec_result": 1
+  },
+  {
+    "idx": 285,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT AVG(Price) ,  AVG(Cases) FROM WINE WHERE YEAR  =  2009 AND Grape  =  \"Zinfandel\"",
+    "pred": "SELECT avg(Price) , avg(Cases) FROM WINE WHERE YEAR = 2009 AND Grape = \"Zinfandel\"",
+    "exec_result": 1
+  },
+  {
+    "idx": 286,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT Name FROM WINE WHERE YEAR  =  \"2008\"",
+    "pred": "SELECT Name FROM WINE WHERE YEAR = 2008",
+    "exec_result": 1
+  },
+  {
+    "idx": 287,
+    "db_id": "wine_1",
+    "question": "",
+    "gold": "SELECT DISTINCT Name FROM WINE ORDER BY Name",
+    "pred": "SELECT DISTINCT Name FROM WINE ORDER BY Name",
+    "exec_result": 1
+  },
+  {
+    "idx": 288,
+    "db_id": "wrestler",
+    "question": "",
+    "gold": "SELECT T1.Time FROM elimination AS T1 JOIN wrestler AS T2 ON T1.Wrestler_ID  =  T2.Wrestler_ID WHERE T2.Days_held  >  50",
+    "pred": "SELECT Days_held FROM wrestler WHERE Days_held > 50",
+    "exec_result": 0
+  },
+  {
+    "idx": 289,
+    "db_id": "wrestler",
+    "question": "",
+    "gold": "SELECT Reign ,  Days_held FROM wrestler",
+    "pred": "SELECT Reign , Days_held FROM wrestler",
+    "exec_result": 1
+  },
+  {
+    "idx": 290,
+    "db_id": "wrestler",
+    "question": "",
+    "gold": "SELECT Name FROM wrestler ORDER BY Days_held ASC LIMIT 1",
+    "pred": "SELECT Name FROM wrestler ORDER BY Days_held ASC LIMIT 1",
+    "exec_result": 1
+  },
+  {
+    "idx": 291,
+    "db_id": "wrestler",
+    "question": "",
+    "gold": "SELECT Team FROM elimination GROUP BY Team HAVING COUNT(*)  >  3",
+    "pred": "SELECT Team FROM elimination GROUP BY Team HAVING COUNT(*) > 3",
+    "exec_result": 1
+  },
+  {
+    "idx": 292,
+    "db_id": "wta_1",
+    "question": "",
+    "gold": "SELECT count(DISTINCT country_code) FROM players",
+    "pred": "SELECT count(DISTINCT country_code) FROM players",
+    "exec_result": 1
+  },
+  {
+    "idx": 293,
+    "db_id": "wta_1",
+    "question": "",
+    "gold": "SELECT first_name ,  last_name FROM players WHERE hand  =  'L' ORDER BY birth_date",
+    "pred": "SELECT first_name , last_name FROM players WHERE hand = 'Left' ORDER BY birth_date",
+    "exec_result": 0
+  },
+  {
+    "idx": 294,
+    "db_id": "wta_1",
+    "question": "",
+    "gold": "SELECT country_code FROM players GROUP BY country_code HAVING count(*)  >  50",
+    "pred": "SELECT country_code FROM players GROUP BY country_code HAVING count(*) > 50",
+    "exec_result": 1
+  },
+  {
+    "idx": 295,
+    "db_id": "yelp",
+    "question": "",
+    "gold": "SELECT business_id FROM business WHERE city  =  \"Los Angeles\" AND name  =  \"Apple Store\";",
+    "pred": "SELECT name FROM store WHERE city = \"Los Angeles\" AND name = \"Apple\"",
+    "exec_result": 0
+  },
+  {
+    "idx": 296,
+    "db_id": "yelp",
+    "question": "",
+    "gold": "SELECT full_address FROM business WHERE city  =  \"Los Angeles\" AND name  =  \"Walmart\";",
+    "pred": "SELECT homepage FROM organization WHERE name = \"Walmart\" AND continent = \"Los Angeles\"",
+    "exec_result": 0
+  },
+  {
+    "idx": 297,
+    "db_id": "yelp",
+    "question": "",
+    "gold": "SELECT COUNT ( DISTINCT text ) FROM tip WHERE YEAR  =  2015;",
+    "pred": "SELECT COUNT ( DISTINCT text ) FROM tip WHERE YEAR = 2015",
+    "exec_result": 1
+  }
+]

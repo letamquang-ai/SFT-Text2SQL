@@ -1,0 +1,192 @@
+reference_tables,predicted_tables
+"publication, journal","publication, journal"
+publication,publication
+"keyword, domain_keyword, domain","domain_keyword, keyword, domain"
+publication,publication
+"publication, journal","publication, journal"
+publication,None
+"keyword, publication_keyword, publication, journal","publication_keyword, journal, keyword, publication"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+"apartment_bookings, apartments","apartment_bookings, apartments"
+apartments,apartments
+apartments,apartments
+"apartment_bookings, apartments","apartment_bookings, apartments"
+trip,trip
+weather,weather
+"weather, trip","weather, trip"
+trip,trip
+trip,trip
+weather,"station, weekly_weather"
+web_client_accelerator,web_client_accelerator
+"accelerator_compatible_browser, web_client_accelerator","browser, accelerator_compatible_browser, web_client_accelerator"
+cinema,cinema
+cinema,cinema
+department,department
+department,department
+classroom,classroom
+instructor,instructor
+instructor,instructor
+"department, instructor",instructor
+"instructor, advisor, student","advisor, student, instructor"
+department,department
+classroom,None
+singer,singer
+singer,singer
+campuses,campuses
+csu_fees,csu_fees
+degrees,"degrees, campuses"
+"csu_fees, campuses","campuses, csu_fees"
+"campuses, faculty",campuses
+campuses,campuses
+campuses,campuses
+customers_cards,customers_cards
+customers_cards,customers_cards
+customers_cards,customers_cards
+"staff, staff_department_assignments","staff_department_assignments, staff"
+products,products
+"staff, staff_department_assignments","staff_department_assignments, staff"
+"staff, staff_department_assignments","staff_department_assignments, staff"
+products,products
+product_suppliers,product_suppliers
+products,products
+"staff, staff_department_assignments","staff_department_assignments, staff"
+"treatments, professionals","treatments, professionals"
+"treatments, dogs","dogs, treatments"
+professionals,professionals
+"treatments, dogs","dogs, treatments"
+"treatments, professionals","treatments, professionals"
+"treatments, dogs","dogs, treatments"
+party,party
+party,party
+"county, election","county, election"
+"party, election","party, election"
+party,party
+county,county
+"party, election","party, election"
+"flight, operate_company","operate_company, flight"
+operate_company,None
+pitstops,pitstops
+races,races
+races,races
+races,races
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+"river, highlow","river, highlow"
+highlow,highlow
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+river,river
+highlow,highlow
+river,river
+room,room
+medication,medication
+"authorship, papers, authors","papers, authors, authorship"
+"inst, authorship, authors","inst, authors, authorship"
+"inst, authorship, papers","papers, inst, authorship"
+authors,authors
+"authorship, papers","papers, authorship"
+papers,None
+"inst, authorship, papers",inst
+actor,actor
+actor,actor
+actor,actor
+"rooms, reservations","rooms, reservations"
+reservations,reservations
+rooms,None
+rooms,rooms
+rooms,rooms
+rooms,rooms
+"rooms, reservations",reservations
+rooms,rooms
+technician,technician
+technician,technician
+"technician, repair_assignment, machine","repair_assignment, technician, machine"
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+manufacturers,manufacturers
+"furniture_manufacte, manufacturer","furniture_manufacte, manufacturer"
+manufacturer,manufacturer
+enzyme,enzyme
+enzyme,enzyme
+enzyme,enzyme
+artist,artist
+music_festival,music_festival
+music_festival,music_festival
+musical,None
+musical,musical
+highschooler,highschooler
+highschooler,None
+"likes, highschooler",highschooler
+"perpetrator, people",perpetrator
+people,None
+"perpetrator, people",perpetrator
+attribute_definitions,attribute_definitions
+catalog_contents,None
+"attribute_definitions, catalog_contents_additional_attributes",attribute_definitions
+building,None
+"building, institution",None
+track,track
+race,"races, race"
+race,race
+track,track
+race,None
+"restaurant, location","location, restaurant"
+"restaurant, location","location, restaurant"
+"restaurant, location","location, restaurant"
+"geographic, restaurant","restaurant, geographic"
+"geographic, restaurant, location","location, restaurant, geographic"
+"geographic, restaurant, location","location, restaurant, geographic"
+"restaurant, location","location, restaurant, geographic"
+"geographic, restaurant, location","location, restaurant, geographic"
+"restaurant, location","location, restaurant"
+"restaurant, location","location, restaurant"
+"geographic, restaurant","restaurant, geographic"
+"restaurant, location","location, restaurant"
+"geographic, restaurant, location","location, restaurant, geographic"
+captain,captain
+ship,ship
+captain,captain
+"captain, ship","captain, ship"
+captain,captain
+"region, affected_region","affected_region, region"
+region,region
+list,list
+list,list
+list,list
+list,list
+transactions,"transactions, investors"
+transactions,transactions
+"transactions, investors","transactions, investors"
+transactions,transactions
+university,university
+university,university
+university,university
+wine,wine
+wine,wine
+wine,wine
+"wine, grapes","produces, wine"
+"wine, appellations","wine, appellations"
+wine,wine
+wine,wine
+wine,wine
+wine,wine
+"wrestler, elimination",wrestler
+wrestler,wrestler
+wrestler,wrestler
+elimination,elimination
+players,players
+players,players
+players,players
+business,None
+business,None
+tip,"business, tip"
